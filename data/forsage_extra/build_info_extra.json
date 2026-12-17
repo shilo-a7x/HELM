@@ -1,0 +1,2569 @@
+{
+ "test_roots": [
+  "0x206b4af321f2b1f2bcb9ad84d0e00ee954659c24",
+  "0x2826b7a67ad6ff6849f52ce5dc9c4cb2efc908bf",
+  "0x2888a99977f83045e120b04ac3343e245b07080e",
+  "0x3f50a10c7cdc2c8159196581827963f32678ea69",
+  "0x480b1f08e126d6a447c3b9d7f16333a22b4b7206",
+  "0x68db8843daa78b6ed6c33fa5c54b799124c6faae",
+  "0x7c605fbcadf784e6698bf14c5ad7a0c24cb62373",
+  "0x89f6be3a2c4e33a252557f09a86b25a66f11513b",
+  "0x96dc01d0e7c6f8ba4a8ffa9460c681bc5c262aaf",
+  "0xfe52f198a347f1c02f95af4370e141660302c30c"
+ ],
+ "seed": 0,
+ "n_candidates": 263,
+ "events": {
+  "NewUserPlace": 1963498,
+  "Registration": 302941,
+  "Upgrade": 471165,
+  "Reinvest": 241745,
+  "MissedEthReceive": 11686,
+  "SentExtraEthDividends": 9940
+ },
+ "registrations": 302941,
+ "graphs": [
+  {
+   "graph_id": "A000",
+   "split": "train",
+   "root_wallet": "0x01371fc6a398c93aed985701474be5918def1e12",
+   "V": 342,
+   "E": 779,
+   "avg_deg": 4.555555555555555,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A001",
+   "split": "train",
+   "root_wallet": "0x01c47c4007deb3d31eead749133aeb04caa1248e",
+   "V": 1066,
+   "E": 2703,
+   "avg_deg": 5.071294559099437,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A002",
+   "split": "train",
+   "root_wallet": "0x03218d9eff2af67cd24b4182713728c07d66b49e",
+   "V": 1791,
+   "E": 4777,
+   "avg_deg": 5.334450027917365,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A003",
+   "split": "train",
+   "root_wallet": "0x055d260533d20fe974dc4ff41eb29669f1f1ab59",
+   "V": 812,
+   "E": 1975,
+   "avg_deg": 4.864532019704433,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A004",
+   "split": "train",
+   "root_wallet": "0x087f1ab1bdce956b30ce270318483eda04357231",
+   "V": 443,
+   "E": 1348,
+   "avg_deg": 6.085778781038375,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A005",
+   "split": "train",
+   "root_wallet": "0x08af8ebace77ae7dad57f784d42b3b846f4b6abc",
+   "V": 469,
+   "E": 1231,
+   "avg_deg": 5.249466950959488,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A006",
+   "split": "train",
+   "root_wallet": "0x09d58f8e067c6e55d66adf2f7e64e3297b54b4c6",
+   "V": 1220,
+   "E": 3348,
+   "avg_deg": 5.488524590163935,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A007",
+   "split": "train",
+   "root_wallet": "0x0dbfcf9ab680edffa7b641b6d62442eb06358961",
+   "V": 1236,
+   "E": 3138,
+   "avg_deg": 5.077669902912621,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A008",
+   "split": "train",
+   "root_wallet": "0x0e382c787b92b1d1fa526101c8181b3520db3a58",
+   "V": 392,
+   "E": 936,
+   "avg_deg": 4.775510204081633,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A009",
+   "split": "train",
+   "root_wallet": "0x0e38ee901d25893b50bb24528c4be003437b9d6f",
+   "V": 327,
+   "E": 848,
+   "avg_deg": 5.186544342507645,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A010",
+   "split": "train",
+   "root_wallet": "0x0eb8d6373cec3f731387613eb9b16f1b454dfbdd",
+   "V": 445,
+   "E": 1388,
+   "avg_deg": 6.238202247191011,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A011",
+   "split": "train",
+   "root_wallet": "0x0f1ed589791ead308b5a70ff012dabcbbf05951d",
+   "V": 1656,
+   "E": 4160,
+   "avg_deg": 5.024154589371981,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A012",
+   "split": "train",
+   "root_wallet": "0x10b8980e10808dd123b12dd0a08526ff979e6457",
+   "V": 302,
+   "E": 713,
+   "avg_deg": 4.7218543046357615,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A013",
+   "split": "train",
+   "root_wallet": "0x11547edf218604bf892892ea2fc5dadf64809805",
+   "V": 865,
+   "E": 2714,
+   "avg_deg": 6.27514450867052,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A014",
+   "split": "train",
+   "root_wallet": "0x115fc3b5bc8f6974b4e666df2c78adbe94d661d4",
+   "V": 370,
+   "E": 923,
+   "avg_deg": 4.989189189189189,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A015",
+   "split": "train",
+   "root_wallet": "0x11def27c9836dc523065d0afeb02fd6a50231b7a",
+   "V": 657,
+   "E": 1596,
+   "avg_deg": 4.858447488584475,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A016",
+   "split": "train",
+   "root_wallet": "0x1237a3b3fb37b812279e628161e11992a0827cfa",
+   "V": 1276,
+   "E": 3236,
+   "avg_deg": 5.072100313479623,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A017",
+   "split": "train",
+   "root_wallet": "0x127fa030b67e3cffa3eb154f51e8146e2ad8c255",
+   "V": 679,
+   "E": 1796,
+   "avg_deg": 5.2901325478645065,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A018",
+   "split": "train",
+   "root_wallet": "0x130c8e7945f5b3cb49b09bfca0579004169aa108",
+   "V": 2000,
+   "E": 5462,
+   "avg_deg": 5.462,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A019",
+   "split": "train",
+   "root_wallet": "0x14243c24ecdac847aecaf35e4ac1d8f097a4e7d3",
+   "V": 1621,
+   "E": 3950,
+   "avg_deg": 4.873534855027761,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A020",
+   "split": "train",
+   "root_wallet": "0x15475694594ba7e97a2c079079af1a337b64959e",
+   "V": 523,
+   "E": 1284,
+   "avg_deg": 4.910133843212237,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A021",
+   "split": "train",
+   "root_wallet": "0x1571301a854a45b4604cfee1f4692b2028bb5eea",
+   "V": 404,
+   "E": 1014,
+   "avg_deg": 5.01980198019802,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A022",
+   "split": "train",
+   "root_wallet": "0x167958dcba508950360cc041729ac71011db9b8b",
+   "V": 471,
+   "E": 1080,
+   "avg_deg": 4.585987261146497,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A023",
+   "split": "train",
+   "root_wallet": "0x1724d6dedc7d27d5aa09386dcc1d8ee101ba5276",
+   "V": 429,
+   "E": 1027,
+   "avg_deg": 4.787878787878788,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A024",
+   "split": "train",
+   "root_wallet": "0x17dd9d0794cb482323ac8ea784531b65208f392a",
+   "V": 783,
+   "E": 2047,
+   "avg_deg": 5.228607918263091,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A025",
+   "split": "train",
+   "root_wallet": "0x17f1609b610dbcf30b0d42491940ddd0c92a8770",
+   "V": 1927,
+   "E": 5649,
+   "avg_deg": 5.86299948105864,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A026",
+   "split": "train",
+   "root_wallet": "0x1989c0d517768fbf94f0246d02847227e2496a84",
+   "V": 442,
+   "E": 1087,
+   "avg_deg": 4.918552036199095,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A027",
+   "split": "train",
+   "root_wallet": "0x1b053c5c4961aa8eb546ccb6f788deed27256d18",
+   "V": 1908,
+   "E": 5188,
+   "avg_deg": 5.438155136268344,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A028",
+   "split": "train",
+   "root_wallet": "0x1b4777db9764ec733dcb8ca6244eaa7e554ddf0a",
+   "V": 1304,
+   "E": 3300,
+   "avg_deg": 5.061349693251533,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A029",
+   "split": "train",
+   "root_wallet": "0x1b991b80249c599c2862424e3aa97c04ef51d6b1",
+   "V": 577,
+   "E": 1335,
+   "avg_deg": 4.62738301559792,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A030",
+   "split": "train",
+   "root_wallet": "0x1c5768b89e85d4abed51816b0da723afc5c0e4cf",
+   "V": 1043,
+   "E": 2731,
+   "avg_deg": 5.236816874400767,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A031",
+   "split": "train",
+   "root_wallet": "0x1c66cbdde725d97f69ea0dee27b0df492abbdf3a",
+   "V": 1142,
+   "E": 3334,
+   "avg_deg": 5.838879159369527,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A032",
+   "split": "train",
+   "root_wallet": "0x1cebac8d46ed70b872fb4d8bdb635a562889b489",
+   "V": 438,
+   "E": 1245,
+   "avg_deg": 5.684931506849315,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A033",
+   "split": "train",
+   "root_wallet": "0x1e217fab764f7ff5cc0b9f6774cd9dc0e192fc3f",
+   "V": 700,
+   "E": 1697,
+   "avg_deg": 4.848571428571429,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A034",
+   "split": "train",
+   "root_wallet": "0x1f2c78bc4c5e0fc606dc40f7c42598f9eb21622a",
+   "V": 524,
+   "E": 1298,
+   "avg_deg": 4.9541984732824424,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A035",
+   "split": "train",
+   "root_wallet": "0x1fb293c8e7916aa7cf2c07a0fbd3419fb4bb95ee",
+   "V": 333,
+   "E": 795,
+   "avg_deg": 4.774774774774775,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A036",
+   "split": "train",
+   "root_wallet": "0x2069fe5c5beaf44db81aed0a281512e40d3f809b",
+   "V": 1329,
+   "E": 4912,
+   "avg_deg": 7.392024078254327,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A037",
+   "split": "train",
+   "root_wallet": "0x20ae14aa92be2c2829cda14b03ee21901956d5e5",
+   "V": 1597,
+   "E": 3994,
+   "avg_deg": 5.0018785222291795,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A038",
+   "split": "train",
+   "root_wallet": "0x21645d77cb0f27ae3d3d6b55d5d1036ba7e2c296",
+   "V": 551,
+   "E": 1341,
+   "avg_deg": 4.867513611615245,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A039",
+   "split": "train",
+   "root_wallet": "0x217d8f91f55ea7b5f6b03e13b921819fb481bed6",
+   "V": 316,
+   "E": 911,
+   "avg_deg": 5.765822784810126,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A040",
+   "split": "train",
+   "root_wallet": "0x2361d47a3e74b12fc5fc264dc46142cf0fd40c56",
+   "V": 1948,
+   "E": 5805,
+   "avg_deg": 5.959958932238193,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A041",
+   "split": "train",
+   "root_wallet": "0x245f7c1d332dcd38364eceb064182a5094e6857d",
+   "V": 1730,
+   "E": 4013,
+   "avg_deg": 4.639306358381503,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A042",
+   "split": "train",
+   "root_wallet": "0x246691d95611bfd8018283337d29dab1880247da",
+   "V": 852,
+   "E": 2531,
+   "avg_deg": 5.94131455399061,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A043",
+   "split": "train",
+   "root_wallet": "0x26540af18554c4695e5bd73440657ba084522470",
+   "V": 934,
+   "E": 2390,
+   "avg_deg": 5.117773019271948,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A044",
+   "split": "train",
+   "root_wallet": "0x26b4cca53786b28f94b2d0ad6a50ddc60946a344",
+   "V": 1561,
+   "E": 4923,
+   "avg_deg": 6.307495195387572,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A045",
+   "split": "train",
+   "root_wallet": "0x27456f1e0f6ae0551ff4aa7b39bc83c2df78f3b8",
+   "V": 1913,
+   "E": 5810,
+   "avg_deg": 6.074228959749085,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A046",
+   "split": "train",
+   "root_wallet": "0x282139ac860171845950994915da8cb1016e14ab",
+   "V": 1909,
+   "E": 4780,
+   "avg_deg": 5.00785751702462,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A047",
+   "split": "train",
+   "root_wallet": "0x283ecc0bc2fd9e965322b8f23995567a93a66baf",
+   "V": 983,
+   "E": 2834,
+   "avg_deg": 5.766022380467955,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A048",
+   "split": "train",
+   "root_wallet": "0x294cb29ea40ea4795bdc946298eb9f287aeb688b",
+   "V": 627,
+   "E": 1821,
+   "avg_deg": 5.8086124401913874,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A049",
+   "split": "train",
+   "root_wallet": "0x2959f76f1a6dea37ef382186ab0572ed5c440eeb",
+   "V": 1062,
+   "E": 2661,
+   "avg_deg": 5.011299435028248,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A050",
+   "split": "train",
+   "root_wallet": "0x2999632055c7928d30f29705ec3afab79dfe40a8",
+   "V": 556,
+   "E": 1461,
+   "avg_deg": 5.255395683453237,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A051",
+   "split": "train",
+   "root_wallet": "0x29bbb594ae2ee99e5b46ce6ec3c6de1cb395a455",
+   "V": 652,
+   "E": 1699,
+   "avg_deg": 5.211656441717792,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A052",
+   "split": "train",
+   "root_wallet": "0x2ae367e12a9ba1ff68be9cbb92cddb8811a32f32",
+   "V": 614,
+   "E": 1744,
+   "avg_deg": 5.680781758957655,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A053",
+   "split": "train",
+   "root_wallet": "0x2c3b7bb0bfafb7f1f550a110d6e85c1d676c3806",
+   "V": 667,
+   "E": 1646,
+   "avg_deg": 4.935532233883058,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A054",
+   "split": "train",
+   "root_wallet": "0x2cfb3ee4b5a9881bc39c0c414de9636ab3b19e4c",
+   "V": 1511,
+   "E": 4267,
+   "avg_deg": 5.647915287888815,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A055",
+   "split": "train",
+   "root_wallet": "0x2d078c3213ab26b0466a61ff6310d6d02d366236",
+   "V": 414,
+   "E": 1099,
+   "avg_deg": 5.309178743961352,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A056",
+   "split": "train",
+   "root_wallet": "0x2ef1c75a46c787d21a4b9da6a61d8a289dd9b4b3",
+   "V": 655,
+   "E": 1915,
+   "avg_deg": 5.847328244274809,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A057",
+   "split": "train",
+   "root_wallet": "0x347aabfb9da15b7d146d07012dddf65a548b030f",
+   "V": 496,
+   "E": 1224,
+   "avg_deg": 4.935483870967742,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A058",
+   "split": "train",
+   "root_wallet": "0x349da6329917adfd30079c0f7b1099c27e2aff9e",
+   "V": 466,
+   "E": 1577,
+   "avg_deg": 6.76824034334764,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A059",
+   "split": "train",
+   "root_wallet": "0x37939702ace2619fff789a3d3998ae701fe00464",
+   "V": 1046,
+   "E": 2466,
+   "avg_deg": 4.7151051625239,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A060",
+   "split": "train",
+   "root_wallet": "0x3832b4d798c741470fdd9cee5b38873a1dc04f60",
+   "V": 321,
+   "E": 808,
+   "avg_deg": 5.034267912772585,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A061",
+   "split": "train",
+   "root_wallet": "0x38a971f034d63e0659b1838723dcbb4282b2dfcd",
+   "V": 577,
+   "E": 1617,
+   "avg_deg": 5.604852686308492,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A062",
+   "split": "train",
+   "root_wallet": "0x39dc73f3047199db07be8a9a49ffc6180ad2ddc2",
+   "V": 411,
+   "E": 1009,
+   "avg_deg": 4.909975669099757,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A063",
+   "split": "train",
+   "root_wallet": "0x3b4f9caa2c553cc6c0d2012ea4af8751da60c9a1",
+   "V": 1093,
+   "E": 2799,
+   "avg_deg": 5.121683440073193,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A064",
+   "split": "train",
+   "root_wallet": "0x3cd052d947b04eebbf60451498a033fb73aa4127",
+   "V": 1327,
+   "E": 3564,
+   "avg_deg": 5.371514694800301,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A065",
+   "split": "train",
+   "root_wallet": "0x3d0d38b48037c7f2650785b03f4a4495007488e2",
+   "V": 451,
+   "E": 1357,
+   "avg_deg": 6.017738359201774,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A066",
+   "split": "train",
+   "root_wallet": "0x3e1f9eab5eff3b946e700c20ce1d759d4a818608",
+   "V": 1140,
+   "E": 3297,
+   "avg_deg": 5.78421052631579,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A067",
+   "split": "train",
+   "root_wallet": "0x3e662242ff6e663ad42a399669efb3740786fd4d",
+   "V": 985,
+   "E": 2601,
+   "avg_deg": 5.2812182741116755,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A068",
+   "split": "train",
+   "root_wallet": "0x4027105c4237aa1e8210db62e62d34708c9568fb",
+   "V": 387,
+   "E": 1013,
+   "avg_deg": 5.235142118863049,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A069",
+   "split": "train",
+   "root_wallet": "0x46ca7d11f41fb28f6b9a54b7a45aefec55b115ed",
+   "V": 1265,
+   "E": 3259,
+   "avg_deg": 5.152569169960474,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A070",
+   "split": "train",
+   "root_wallet": "0x47a5b86fc8a20d70c7332578cfe81b8afe12ea37",
+   "V": 828,
+   "E": 2311,
+   "avg_deg": 5.582125603864735,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A071",
+   "split": "train",
+   "root_wallet": "0x48a259122421ee3a1b6e268c446e4624d8bb6f57",
+   "V": 432,
+   "E": 1191,
+   "avg_deg": 5.513888888888889,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A072",
+   "split": "train",
+   "root_wallet": "0x48d2d08007da9450f2ca175a44e16e4ce56e98b5",
+   "V": 1400,
+   "E": 3377,
+   "avg_deg": 4.824285714285714,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A073",
+   "split": "train",
+   "root_wallet": "0x491914175dcc143376c08d6d6a5b76dc89791799",
+   "V": 820,
+   "E": 2218,
+   "avg_deg": 5.409756097560976,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A074",
+   "split": "train",
+   "root_wallet": "0x496de9ec5c2f5eabbb2292e135ef3f1df541bb38",
+   "V": 549,
+   "E": 1446,
+   "avg_deg": 5.26775956284153,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A075",
+   "split": "train",
+   "root_wallet": "0x4a26b856e9eb9db65ec5acb93214eabbcbe3a749",
+   "V": 1274,
+   "E": 3780,
+   "avg_deg": 5.934065934065934,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A076",
+   "split": "train",
+   "root_wallet": "0x4b635b4deb29f749c80c0bf0a2531aa55c832283",
+   "V": 1517,
+   "E": 3569,
+   "avg_deg": 4.705339485827291,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A077",
+   "split": "train",
+   "root_wallet": "0x4beb5f6da07579d5e432a309df1bf2a60b85e806",
+   "V": 863,
+   "E": 2150,
+   "avg_deg": 4.9826187717265356,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A078",
+   "split": "train",
+   "root_wallet": "0x4cb823e1e39311a1c6c1bed56751cef22b3cc115",
+   "V": 405,
+   "E": 974,
+   "avg_deg": 4.809876543209876,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A079",
+   "split": "train",
+   "root_wallet": "0x4fcaf026c461dc4d3b87a8d3d02b98adb187ac89",
+   "V": 494,
+   "E": 1510,
+   "avg_deg": 6.113360323886639,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A080",
+   "split": "train",
+   "root_wallet": "0x503cb2f55b499d3dccb412a46299ea02f83462f0",
+   "V": 504,
+   "E": 1305,
+   "avg_deg": 5.178571428571429,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A081",
+   "split": "train",
+   "root_wallet": "0x5414bead164792eb0a587e66e2bb1796dcdfa903",
+   "V": 531,
+   "E": 1461,
+   "avg_deg": 5.502824858757062,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A082",
+   "split": "train",
+   "root_wallet": "0x54a8655fbf0c5b1ef21ec20fd9366a003c6d9f8d",
+   "V": 306,
+   "E": 709,
+   "avg_deg": 4.633986928104576,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A083",
+   "split": "train",
+   "root_wallet": "0x54d5412e19618eafc1c937a0343393d13acc8d26",
+   "V": 377,
+   "E": 914,
+   "avg_deg": 4.848806366047746,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A084",
+   "split": "train",
+   "root_wallet": "0x55e1f8745f66ae18e10d299cfc4d491bdab3ac34",
+   "V": 1275,
+   "E": 3474,
+   "avg_deg": 5.449411764705882,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A085",
+   "split": "train",
+   "root_wallet": "0x56c626ba3b996842b966397c9e060d0512dff84e",
+   "V": 1968,
+   "E": 5217,
+   "avg_deg": 5.301829268292683,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A086",
+   "split": "train",
+   "root_wallet": "0x575e2f512f2e8f7b91e6b462f9d44e0613afe437",
+   "V": 347,
+   "E": 1048,
+   "avg_deg": 6.040345821325649,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A087",
+   "split": "train",
+   "root_wallet": "0x5b955f807dd62e1607d191f26c076f2279425c77",
+   "V": 334,
+   "E": 763,
+   "avg_deg": 4.568862275449102,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A088",
+   "split": "train",
+   "root_wallet": "0x5bb1a72ffbdbfa85474c3528b417b2b85fad90e1",
+   "V": 374,
+   "E": 973,
+   "avg_deg": 5.2032085561497325,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A089",
+   "split": "train",
+   "root_wallet": "0x5c492f38b5485af2ed23e9b6758f5cb82b477598",
+   "V": 913,
+   "E": 2186,
+   "avg_deg": 4.788608981380066,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A090",
+   "split": "train",
+   "root_wallet": "0x5ccd42d8390d9f9a2fde523df251685bb9a31e31",
+   "V": 637,
+   "E": 1938,
+   "avg_deg": 6.0847723704866565,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A091",
+   "split": "train",
+   "root_wallet": "0x5e6b56773322e9e4722cb7d8092af6a93ab29c9f",
+   "V": 1251,
+   "E": 3342,
+   "avg_deg": 5.342925659472422,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A092",
+   "split": "train",
+   "root_wallet": "0x5f5f7f56aef832edd679a25dd9fe0602521a0d39",
+   "V": 345,
+   "E": 819,
+   "avg_deg": 4.747826086956522,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A093",
+   "split": "train",
+   "root_wallet": "0x5fe5ba4dc690eadc7e284cde5c679301f0809be9",
+   "V": 1837,
+   "E": 5101,
+   "avg_deg": 5.553620032661949,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A094",
+   "split": "train",
+   "root_wallet": "0x603e087cd14f0786246568f240d2a0811eecc221",
+   "V": 363,
+   "E": 818,
+   "avg_deg": 4.506887052341598,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A095",
+   "split": "train",
+   "root_wallet": "0x6057219fbaa4197fe892ee3036cdfc5faf76d185",
+   "V": 1658,
+   "E": 4894,
+   "avg_deg": 5.9034981905910735,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A096",
+   "split": "train",
+   "root_wallet": "0x6120d6da41d0c71f12abc3058614d275fe377030",
+   "V": 300,
+   "E": 710,
+   "avg_deg": 4.733333333333333,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A097",
+   "split": "train",
+   "root_wallet": "0x6122f011d9987726f32051f29dab2fd500af90ba",
+   "V": 856,
+   "E": 2071,
+   "avg_deg": 4.838785046728972,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A098",
+   "split": "train",
+   "root_wallet": "0x61275b6844ef196925fb1ac6c8835b8e3c421582",
+   "V": 1257,
+   "E": 3147,
+   "avg_deg": 5.007159904534606,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A099",
+   "split": "train",
+   "root_wallet": "0x61edd3e5bde6c3be6805058d4484d5e53a3b4e8e",
+   "V": 383,
+   "E": 912,
+   "avg_deg": 4.762402088772846,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A100",
+   "split": "train",
+   "root_wallet": "0x62f241b54eec2cc1e5d0fbe31930d5d40e5dceaa",
+   "V": 866,
+   "E": 2178,
+   "avg_deg": 5.030023094688222,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A101",
+   "split": "train",
+   "root_wallet": "0x6315ba22d61e80302a5cc2c69359b69aa447fb85",
+   "V": 1493,
+   "E": 3824,
+   "avg_deg": 5.12257200267917,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A102",
+   "split": "train",
+   "root_wallet": "0x636c6f6fc8f415a11614cc1d89bac6f1448c930d",
+   "V": 479,
+   "E": 1333,
+   "avg_deg": 5.565762004175365,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A103",
+   "split": "train",
+   "root_wallet": "0x64bf1e3d22d6ecc0f34913e5c3e7d827b6d28cb0",
+   "V": 1508,
+   "E": 3634,
+   "avg_deg": 4.819628647214854,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A104",
+   "split": "train",
+   "root_wallet": "0x654dfe22f06e49463d3e0b6c3322a59bbc8a0d29",
+   "V": 415,
+   "E": 1116,
+   "avg_deg": 5.378313253012048,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A105",
+   "split": "train",
+   "root_wallet": "0x67edd594f7fce088c333861bb1fe82b51beae331",
+   "V": 522,
+   "E": 1447,
+   "avg_deg": 5.5440613026819925,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A106",
+   "split": "train",
+   "root_wallet": "0x68f65a470c74bd7ceae0de752653641382ca6c58",
+   "V": 474,
+   "E": 1420,
+   "avg_deg": 5.991561181434599,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A107",
+   "split": "train",
+   "root_wallet": "0x6b180a0cc47c7396399e433b6797b5893aa9ef32",
+   "V": 484,
+   "E": 1201,
+   "avg_deg": 4.962809917355372,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A108",
+   "split": "train",
+   "root_wallet": "0x6dc03b56dd3ca2000488991a22b32a7174503905",
+   "V": 1855,
+   "E": 4500,
+   "avg_deg": 4.8517520215633425,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A109",
+   "split": "train",
+   "root_wallet": "0x6f29e98225c5a8acd35be140290f70b3111991f7",
+   "V": 961,
+   "E": 2763,
+   "avg_deg": 5.750260145681581,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A110",
+   "split": "train",
+   "root_wallet": "0x701857a636f2917486563c2ddf53d56ce752d012",
+   "V": 438,
+   "E": 1033,
+   "avg_deg": 4.71689497716895,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A111",
+   "split": "train",
+   "root_wallet": "0x702a56be0ac9ba4ac24955ba847389d032110aaf",
+   "V": 577,
+   "E": 1524,
+   "avg_deg": 5.282495667244367,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A112",
+   "split": "train",
+   "root_wallet": "0x70400b8d48a8e9284865cdbf5e1d3e5bbabab137",
+   "V": 1218,
+   "E": 3182,
+   "avg_deg": 5.22495894909688,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A113",
+   "split": "train",
+   "root_wallet": "0x719fe825129a651c01c6c434a536e89ebf5c632a",
+   "V": 1394,
+   "E": 3785,
+   "avg_deg": 5.430416068866571,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A114",
+   "split": "train",
+   "root_wallet": "0x71d3328e63e96127db069101bbf5dd802ab23270",
+   "V": 766,
+   "E": 1846,
+   "avg_deg": 4.819843342036553,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A115",
+   "split": "train",
+   "root_wallet": "0x759cb3daa2384f6d03b618faffb839b8cecd7b3f",
+   "V": 433,
+   "E": 1042,
+   "avg_deg": 4.812933025404157,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A116",
+   "split": "train",
+   "root_wallet": "0x76866f56ad628efc6ab307f08e93a2d0d4e67ed4",
+   "V": 562,
+   "E": 1611,
+   "avg_deg": 5.733096085409253,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A117",
+   "split": "train",
+   "root_wallet": "0x77626d671b518e7d3601f9219f6f84ba6a3a8199",
+   "V": 674,
+   "E": 1635,
+   "avg_deg": 4.851632047477745,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A118",
+   "split": "train",
+   "root_wallet": "0x784772fb1ca69444a3f1b69e4eeea851bc522062",
+   "V": 321,
+   "E": 675,
+   "avg_deg": 4.205607476635514,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A119",
+   "split": "train",
+   "root_wallet": "0x790b38b9be9afc0213773f4807ce5e320e4af11b",
+   "V": 350,
+   "E": 780,
+   "avg_deg": 4.457142857142857,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A120",
+   "split": "train",
+   "root_wallet": "0x799d67e8042f4be88ca49872019592ee6d721631",
+   "V": 487,
+   "E": 1187,
+   "avg_deg": 4.874743326488707,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A121",
+   "split": "train",
+   "root_wallet": "0x7aba45c272fb4bc31bffccec8d19e5f9cd602858",
+   "V": 1939,
+   "E": 4735,
+   "avg_deg": 4.883960804538422,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A122",
+   "split": "train",
+   "root_wallet": "0x7c959ac7eb3a1f44bdc1465c74e09ca7a9bdcaf2",
+   "V": 1116,
+   "E": 2826,
+   "avg_deg": 5.064516129032258,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A123",
+   "split": "train",
+   "root_wallet": "0x7ca6c8cb491e240cd7c48ed98efa542a9a49b2cc",
+   "V": 332,
+   "E": 804,
+   "avg_deg": 4.843373493975903,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A124",
+   "split": "train",
+   "root_wallet": "0x7eb01babf82177ad83267de5d2b71e8b9c87b9ef",
+   "V": 319,
+   "E": 715,
+   "avg_deg": 4.482758620689655,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A125",
+   "split": "train",
+   "root_wallet": "0x7fe1c4829aeb3424145e32466b9b609beed96365",
+   "V": 1975,
+   "E": 5062,
+   "avg_deg": 5.126075949367088,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A126",
+   "split": "train",
+   "root_wallet": "0x814e6c5b9970e3e7745a446d0fb7dca3d3c6dbb0",
+   "V": 1181,
+   "E": 3277,
+   "avg_deg": 5.549534292972058,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A127",
+   "split": "train",
+   "root_wallet": "0x83551a95a57e5e713b7025965ed76ef1729dfa6d",
+   "V": 1056,
+   "E": 2486,
+   "avg_deg": 4.708333333333333,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A128",
+   "split": "train",
+   "root_wallet": "0x83881530fa1a08a84acc59aefd978a1b2bf6bbc7",
+   "V": 1650,
+   "E": 4467,
+   "avg_deg": 5.414545454545454,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A129",
+   "split": "train",
+   "root_wallet": "0x84d8d7023b93fc09eef7562b2c1472cedf281341",
+   "V": 578,
+   "E": 1466,
+   "avg_deg": 5.072664359861592,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A130",
+   "split": "train",
+   "root_wallet": "0x853b99247ceef9e928548c3d5e0140ea787122db",
+   "V": 345,
+   "E": 840,
+   "avg_deg": 4.869565217391305,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A131",
+   "split": "train",
+   "root_wallet": "0x86a21cd4b234b012d0a1c13086fe94eafaa06ce2",
+   "V": 798,
+   "E": 1912,
+   "avg_deg": 4.791979949874687,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A132",
+   "split": "train",
+   "root_wallet": "0x87b2aceb418cd5c4e7592d85475f3915ff170ced",
+   "V": 771,
+   "E": 2097,
+   "avg_deg": 5.439688715953308,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A133",
+   "split": "train",
+   "root_wallet": "0x87b47039ff4691cf15c48e28459cac07357ed7d8",
+   "V": 982,
+   "E": 2712,
+   "avg_deg": 5.5234215885947044,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A134",
+   "split": "train",
+   "root_wallet": "0x89c668463f3e79794fba705f4457f4b623229ff2",
+   "V": 366,
+   "E": 827,
+   "avg_deg": 4.51912568306011,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A135",
+   "split": "train",
+   "root_wallet": "0x89c9820387bdbe71d70b461a74740bb2fc6823a3",
+   "V": 307,
+   "E": 747,
+   "avg_deg": 4.866449511400652,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A136",
+   "split": "train",
+   "root_wallet": "0x89e7020f8a36f7fc0b327fc807a5337e7ce40de6",
+   "V": 710,
+   "E": 1697,
+   "avg_deg": 4.780281690140845,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A137",
+   "split": "train",
+   "root_wallet": "0x8a0c681d0b9c5faebd71bf1c55791a718edb6d5c",
+   "V": 354,
+   "E": 899,
+   "avg_deg": 5.0790960451977405,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A138",
+   "split": "train",
+   "root_wallet": "0x8c7d639ce3b23cfef6c9ed2a3d591c9b9b34800d",
+   "V": 727,
+   "E": 2035,
+   "avg_deg": 5.598349381017882,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A139",
+   "split": "train",
+   "root_wallet": "0x8d15deb3c3bf345e2331cb78525f9d2ac03d2254",
+   "V": 1763,
+   "E": 4295,
+   "avg_deg": 4.872376630743052,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A140",
+   "split": "train",
+   "root_wallet": "0x8ec30ab7fd71f4072a173c032418515faae48191",
+   "V": 1643,
+   "E": 5916,
+   "avg_deg": 7.201460742544127,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A141",
+   "split": "train",
+   "root_wallet": "0x90b9c57e764d6acc8cc812fafc3c2787694aa674",
+   "V": 310,
+   "E": 737,
+   "avg_deg": 4.754838709677419,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A142",
+   "split": "train",
+   "root_wallet": "0x91cd8de4c456ff203b94a254f94e3e3af6e22bd2",
+   "V": 688,
+   "E": 2237,
+   "avg_deg": 6.502906976744186,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A143",
+   "split": "train",
+   "root_wallet": "0x9200772f7d40f91cf54c615a442045ab9d1fe02a",
+   "V": 441,
+   "E": 1072,
+   "avg_deg": 4.861678004535148,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A144",
+   "split": "train",
+   "root_wallet": "0x92963f392d0f4fe6d7115f31935ec72cbf6dac76",
+   "V": 494,
+   "E": 1167,
+   "avg_deg": 4.724696356275303,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A145",
+   "split": "train",
+   "root_wallet": "0x942bbe7de979591c4831d885304c57ed68facf29",
+   "V": 637,
+   "E": 1459,
+   "avg_deg": 4.580847723704866,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A146",
+   "split": "train",
+   "root_wallet": "0x9508a33e38c30749b5e64d5065b6bf6ef0d59bea",
+   "V": 456,
+   "E": 1192,
+   "avg_deg": 5.228070175438597,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A147",
+   "split": "train",
+   "root_wallet": "0x95110c571120cd8041d958bb93556d9776621377",
+   "V": 563,
+   "E": 1482,
+   "avg_deg": 5.264653641207815,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A148",
+   "split": "train",
+   "root_wallet": "0x966a966c157abd7193ee56671e838aec21bd9a44",
+   "V": 1918,
+   "E": 5445,
+   "avg_deg": 5.677789363920751,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A149",
+   "split": "train",
+   "root_wallet": "0x969fd54bd436d922c6684f34c93ff5e828ef37d1",
+   "V": 323,
+   "E": 770,
+   "avg_deg": 4.767801857585139,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A150",
+   "split": "train",
+   "root_wallet": "0x9730f8d781c7c8de0fc5fa5d593e4b1f703de4b3",
+   "V": 673,
+   "E": 1710,
+   "avg_deg": 5.081723625557206,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A151",
+   "split": "train",
+   "root_wallet": "0x985a9690a025f1a03d0beabc61bfcb0ec654b2f4",
+   "V": 1988,
+   "E": 7310,
+   "avg_deg": 7.354124748490945,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A152",
+   "split": "train",
+   "root_wallet": "0x997bd42ac30cbd952012fdeef4287fa17bacc99f",
+   "V": 1391,
+   "E": 3921,
+   "avg_deg": 5.637670740474479,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A153",
+   "split": "train",
+   "root_wallet": "0x999abc2347d09be9e649f84b9c1d96cecef6e183",
+   "V": 1976,
+   "E": 5959,
+   "avg_deg": 6.031376518218623,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A154",
+   "split": "train",
+   "root_wallet": "0x9bbbc6c93c5b8cd7d700cce625b8e3d60d4beb88",
+   "V": 447,
+   "E": 1109,
+   "avg_deg": 4.961968680089486,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A155",
+   "split": "train",
+   "root_wallet": "0x9cc4f676ddae886b56ebfe4130e4409ce8f0ae34",
+   "V": 1873,
+   "E": 4672,
+   "avg_deg": 4.988788040576615,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A156",
+   "split": "train",
+   "root_wallet": "0x9d295ecbb0f257abab47fba12449a156ce03c977",
+   "V": 1425,
+   "E": 3788,
+   "avg_deg": 5.316491228070175,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A157",
+   "split": "train",
+   "root_wallet": "0x9e5c2373f8041bd9554ab4a38c20268dd9da4a70",
+   "V": 985,
+   "E": 2747,
+   "avg_deg": 5.57766497461929,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A158",
+   "split": "train",
+   "root_wallet": "0x9fce569bcc84164fdde4bb255ecd1f9e166ec2e4",
+   "V": 329,
+   "E": 1112,
+   "avg_deg": 6.759878419452887,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A159",
+   "split": "train",
+   "root_wallet": "0x9ff4fdb9a83423d502fb7ab25c641fd3a0960f18",
+   "V": 1309,
+   "E": 3484,
+   "avg_deg": 5.323147440794499,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A160",
+   "split": "train",
+   "root_wallet": "0xa111464283b8ab606c75aa0d6a0e992690299025",
+   "V": 883,
+   "E": 2221,
+   "avg_deg": 5.0305775764439415,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A161",
+   "split": "train",
+   "root_wallet": "0xa11fd29387642525aaf8c420751df6c5431a5071",
+   "V": 531,
+   "E": 1935,
+   "avg_deg": 7.288135593220339,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A162",
+   "split": "train",
+   "root_wallet": "0xa19d3ef8caf039708d93cd6f4e9ade8cab7daac7",
+   "V": 345,
+   "E": 794,
+   "avg_deg": 4.602898550724638,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A163",
+   "split": "train",
+   "root_wallet": "0xa3683fe9d9c8e667d848023df6374f99dace3df5",
+   "V": 987,
+   "E": 2974,
+   "avg_deg": 6.026342451874367,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A164",
+   "split": "train",
+   "root_wallet": "0xa38015706f495db88c176b0093592b809bce86f4",
+   "V": 1033,
+   "E": 2781,
+   "avg_deg": 5.384317521781219,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A165",
+   "split": "train",
+   "root_wallet": "0xa3dbfe118cd9bf1e6da67622e555a8e9b4d6b434",
+   "V": 915,
+   "E": 2159,
+   "avg_deg": 4.719125683060109,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A166",
+   "split": "train",
+   "root_wallet": "0xa4271e0161215fe15a48c96297bf8a1127bf0045",
+   "V": 520,
+   "E": 1321,
+   "avg_deg": 5.0807692307692305,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A167",
+   "split": "train",
+   "root_wallet": "0xa53239d86623c373948fe119261022969a3f7c2d",
+   "V": 765,
+   "E": 2479,
+   "avg_deg": 6.481045751633987,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A168",
+   "split": "train",
+   "root_wallet": "0xa8c918bba701c9bbe3d21bab916f892b761baf0b",
+   "V": 368,
+   "E": 977,
+   "avg_deg": 5.309782608695652,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A169",
+   "split": "train",
+   "root_wallet": "0xa9eb17d134bfccf1283acb3039b857d9ccc27ddd",
+   "V": 541,
+   "E": 1231,
+   "avg_deg": 4.550831792975971,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A170",
+   "split": "train",
+   "root_wallet": "0xab7a934b1cd3a71e4bbdd253da19bf0e7e9412e8",
+   "V": 555,
+   "E": 2053,
+   "avg_deg": 7.398198198198198,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A171",
+   "split": "train",
+   "root_wallet": "0xacd8d7aef748ff01b313317c2723dab9da3dbe96",
+   "V": 1143,
+   "E": 2830,
+   "avg_deg": 4.951881014873141,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A172",
+   "split": "train",
+   "root_wallet": "0xada5eb0a2aa0dd066f9f7929922e2dff4c41b1c1",
+   "V": 387,
+   "E": 1006,
+   "avg_deg": 5.198966408268734,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A173",
+   "split": "train",
+   "root_wallet": "0xaea3aef42c788e7a9a377e38218c6d285b7d0827",
+   "V": 1017,
+   "E": 3064,
+   "avg_deg": 6.025565388397247,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A174",
+   "split": "train",
+   "root_wallet": "0xb05f69c56c1b92bbde56539f4a8fb2b00d77932e",
+   "V": 360,
+   "E": 989,
+   "avg_deg": 5.4944444444444445,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A175",
+   "split": "train",
+   "root_wallet": "0xb19888c60372d1cb48538c0fca2ddf6e1ca09571",
+   "V": 490,
+   "E": 1176,
+   "avg_deg": 4.8,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A176",
+   "split": "train",
+   "root_wallet": "0xb2078ddc72f98d740e3a3100f28705dfd89d409e",
+   "V": 319,
+   "E": 871,
+   "avg_deg": 5.460815047021944,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A177",
+   "split": "train",
+   "root_wallet": "0xb2680af263d9bbd57c4c752831480b9e17bdd452",
+   "V": 421,
+   "E": 1012,
+   "avg_deg": 4.807600950118765,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A178",
+   "split": "train",
+   "root_wallet": "0xb2689c0af56254f9b6ca22848416c66a0b939dcc",
+   "V": 1270,
+   "E": 3245,
+   "avg_deg": 5.110236220472441,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A179",
+   "split": "train",
+   "root_wallet": "0xb349a06efb587c72c2a82798e9e1ba72ddbfd2e0",
+   "V": 394,
+   "E": 1014,
+   "avg_deg": 5.147208121827411,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A180",
+   "split": "train",
+   "root_wallet": "0xb46df057f9485f0b3c824809e3f9cd6d106f3751",
+   "V": 367,
+   "E": 1069,
+   "avg_deg": 5.825613079019074,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A181",
+   "split": "train",
+   "root_wallet": "0xb5954e305ecee6cb8e30edf59438301bfe734fe3",
+   "V": 1034,
+   "E": 2754,
+   "avg_deg": 5.326885880077369,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A182",
+   "split": "train",
+   "root_wallet": "0xb5ecfebd77324449795b7178f6f01ff8a88db92c",
+   "V": 941,
+   "E": 2742,
+   "avg_deg": 5.8278427205100956,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A183",
+   "split": "train",
+   "root_wallet": "0xb5ff37e9a2a36718aabbb43da17bcd5b3765dffb",
+   "V": 1678,
+   "E": 4486,
+   "avg_deg": 5.3468414779499405,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A184",
+   "split": "train",
+   "root_wallet": "0xb8c94a44ac58574aee0ad60b4aa2ccfb8c0b0ea8",
+   "V": 767,
+   "E": 1876,
+   "avg_deg": 4.891786179921773,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A185",
+   "split": "train",
+   "root_wallet": "0xbae33b217bcc34c00cd28f5f82a81b94660201c9",
+   "V": 373,
+   "E": 821,
+   "avg_deg": 4.402144772117962,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A186",
+   "split": "train",
+   "root_wallet": "0xbb36545c0c33e871c20d376ce7e775e201466337",
+   "V": 766,
+   "E": 1998,
+   "avg_deg": 5.216710182767624,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A187",
+   "split": "train",
+   "root_wallet": "0xbc5236b48a7c11d9c5eb36b15473b860d7e79582",
+   "V": 405,
+   "E": 1088,
+   "avg_deg": 5.37283950617284,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A188",
+   "split": "train",
+   "root_wallet": "0xbd3ac03bf90108ae7b319495648c5b4dcccbbde7",
+   "V": 902,
+   "E": 2311,
+   "avg_deg": 5.124168514412417,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A189",
+   "split": "train",
+   "root_wallet": "0xbd72f51b4fea3d808f94e7f316a92feb8a63a002",
+   "V": 1312,
+   "E": 3288,
+   "avg_deg": 5.012195121951219,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A190",
+   "split": "train",
+   "root_wallet": "0xc0e8c797a3390f6380adcbfaa43b51b2db590aca",
+   "V": 300,
+   "E": 743,
+   "avg_deg": 4.953333333333333,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A191",
+   "split": "train",
+   "root_wallet": "0xc13019b5f4a760dd2d30cb50a0127d1d440571c2",
+   "V": 406,
+   "E": 1099,
+   "avg_deg": 5.413793103448276,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A192",
+   "split": "train",
+   "root_wallet": "0xc2daa3a74a481d9dd29c6f361aae677e0d6759ad",
+   "V": 322,
+   "E": 840,
+   "avg_deg": 5.217391304347826,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A193",
+   "split": "train",
+   "root_wallet": "0xc2fce6d8e687f35e43dcd4b0c09ebd37aa6e8f41",
+   "V": 468,
+   "E": 1142,
+   "avg_deg": 4.880341880341881,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A194",
+   "split": "train",
+   "root_wallet": "0xc348cae7f14b9b39da5a364d18eeb1ce1a75c64f",
+   "V": 321,
+   "E": 783,
+   "avg_deg": 4.878504672897196,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A195",
+   "split": "train",
+   "root_wallet": "0xc43f9365a1d3cb03322eebf1732974e621ae0a7f",
+   "V": 1001,
+   "E": 3026,
+   "avg_deg": 6.045954045954046,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A196",
+   "split": "train",
+   "root_wallet": "0xc5ff2314db014438b8ad31ee13f1b3d77c502a86",
+   "V": 808,
+   "E": 2264,
+   "avg_deg": 5.603960396039604,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A197",
+   "split": "train",
+   "root_wallet": "0xc6bddc45287245d67ac5693cd86a6795ae214f6b",
+   "V": 457,
+   "E": 1316,
+   "avg_deg": 5.759299781181619,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A198",
+   "split": "train",
+   "root_wallet": "0xc6f25c39aa9ec59e7d2355c0b34ff62f62f79491",
+   "V": 787,
+   "E": 2028,
+   "avg_deg": 5.1537484116899615,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A199",
+   "split": "train",
+   "root_wallet": "0xc84f3bc0caca58388b349a82a97d7f43ccffaa1f",
+   "V": 491,
+   "E": 1250,
+   "avg_deg": 5.091649694501018,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A200",
+   "split": "train",
+   "root_wallet": "0xc8d24fbd632e1a8d3f5a7539d7e7c0dac177c261",
+   "V": 451,
+   "E": 1205,
+   "avg_deg": 5.343680709534368,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A201",
+   "split": "train",
+   "root_wallet": "0xc8f29c2a2c4640be013378b30a2280dbe643fc47",
+   "V": 1762,
+   "E": 4477,
+   "avg_deg": 5.08172531214529,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A202",
+   "split": "train",
+   "root_wallet": "0xca737d0495c67375bc0f253bce74190ab533d920",
+   "V": 480,
+   "E": 1259,
+   "avg_deg": 5.245833333333334,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A203",
+   "split": "train",
+   "root_wallet": "0xcd85a2268d09d723fc1914e0875d9a7718465f10",
+   "V": 1418,
+   "E": 3978,
+   "avg_deg": 5.610719322990127,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A204",
+   "split": "train",
+   "root_wallet": "0xcdc5d874df2113a013923e0d916bc5ea82005e02",
+   "V": 419,
+   "E": 1038,
+   "avg_deg": 4.954653937947494,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A205",
+   "split": "train",
+   "root_wallet": "0xcef628b6f089382a3e5466c977cd0cb412ee2736",
+   "V": 1309,
+   "E": 3846,
+   "avg_deg": 5.87624140565317,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A206",
+   "split": "train",
+   "root_wallet": "0xcff4b12d4fdac0f9c17a10379dc7977bccab8d1a",
+   "V": 541,
+   "E": 1347,
+   "avg_deg": 4.979667282809612,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A207",
+   "split": "train",
+   "root_wallet": "0xd1e619399c91ea8d9ff5b97420f364486c2aed78",
+   "V": 1441,
+   "E": 4046,
+   "avg_deg": 5.615544760582929,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A208",
+   "split": "train",
+   "root_wallet": "0xd24de409ce433fc2f4da78496bedf59395d95642",
+   "V": 688,
+   "E": 1661,
+   "avg_deg": 4.828488372093023,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A209",
+   "split": "train",
+   "root_wallet": "0xd35ec73bed55ed7a3b3d08bab2788113642a4d58",
+   "V": 1482,
+   "E": 4064,
+   "avg_deg": 5.484480431848853,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A210",
+   "split": "train",
+   "root_wallet": "0xd3ec8857a3bdd9a3506a1134fd8dac84deae22ed",
+   "V": 1274,
+   "E": 3198,
+   "avg_deg": 5.020408163265306,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A211",
+   "split": "train",
+   "root_wallet": "0xd5b934d2310f53d6aaef1d8e9743519b4dd73617",
+   "V": 1863,
+   "E": 6103,
+   "avg_deg": 6.551798174986581,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A212",
+   "split": "train",
+   "root_wallet": "0xd6de4734532d3b13f4f22c2358121a5ceb1fa4ae",
+   "V": 342,
+   "E": 855,
+   "avg_deg": 5.0,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A213",
+   "split": "train",
+   "root_wallet": "0xd8835cb071aaf9b56b1ad296415e5e3a17a9ad8e",
+   "V": 1452,
+   "E": 3540,
+   "avg_deg": 4.87603305785124,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A214",
+   "split": "train",
+   "root_wallet": "0xd8f7dcda0058b1dc75d938b155d9f2e87980a15a",
+   "V": 1069,
+   "E": 2651,
+   "avg_deg": 4.95977549111319,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A215",
+   "split": "train",
+   "root_wallet": "0xdb00592978c3dd6f1cb855af5fcf1e0b07843218",
+   "V": 424,
+   "E": 1083,
+   "avg_deg": 5.1084905660377355,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A216",
+   "split": "train",
+   "root_wallet": "0xdb5cb7e4b5a21ee75c93e56fb62a02211a4e324b",
+   "V": 311,
+   "E": 771,
+   "avg_deg": 4.958199356913183,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A217",
+   "split": "train",
+   "root_wallet": "0xdc27569e88ce73221a272c4746f429d344ab3e62",
+   "V": 453,
+   "E": 1196,
+   "avg_deg": 5.2803532008830025,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A218",
+   "split": "train",
+   "root_wallet": "0xe143b8becadc6edb5c958f5117a3cad0749eb396",
+   "V": 700,
+   "E": 1707,
+   "avg_deg": 4.877142857142857,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A219",
+   "split": "train",
+   "root_wallet": "0xe2ad8ee1d76fd8e0239deaf50904cb191ec87aa0",
+   "V": 1124,
+   "E": 2834,
+   "avg_deg": 5.04270462633452,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A220",
+   "split": "train",
+   "root_wallet": "0xe3cd34c662e89d961d56ef0eea545437d41ab900",
+   "V": 827,
+   "E": 2398,
+   "avg_deg": 5.799274486094316,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A221",
+   "split": "train",
+   "root_wallet": "0xe51d7e00493df2b14dd23f260ff977f01352a901",
+   "V": 311,
+   "E": 742,
+   "avg_deg": 4.771704180064309,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A222",
+   "split": "train",
+   "root_wallet": "0xe5704985aea10a22b10580a47810a97d8bb3baff",
+   "V": 1034,
+   "E": 2634,
+   "avg_deg": 5.094777562862669,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A223",
+   "split": "train",
+   "root_wallet": "0xe5c59c5934d01855fb67eed266216705241cd180",
+   "V": 491,
+   "E": 1210,
+   "avg_deg": 4.928716904276985,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A224",
+   "split": "train",
+   "root_wallet": "0xe6bbe83a26ce19e745f079c4b749a89e0fff6057",
+   "V": 491,
+   "E": 1202,
+   "avg_deg": 4.896130346232179,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A225",
+   "split": "train",
+   "root_wallet": "0xe74069c4a64d316126dd785da5b9688dfa6a28a5",
+   "V": 845,
+   "E": 2141,
+   "avg_deg": 5.067455621301775,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A226",
+   "split": "train",
+   "root_wallet": "0xe7ff6c7f9a109475f73850e8e8e6ee8f700c2b1d",
+   "V": 300,
+   "E": 751,
+   "avg_deg": 5.006666666666667,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A227",
+   "split": "train",
+   "root_wallet": "0xe87050c167196e3cd620f4a68bab131bb9cea47e",
+   "V": 1355,
+   "E": 3421,
+   "avg_deg": 5.049446494464945,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A228",
+   "split": "train",
+   "root_wallet": "0xeb95a1d93967e1a8906395f8d7d6738d30e95b25",
+   "V": 1825,
+   "E": 5088,
+   "avg_deg": 5.5758904109589045,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A229",
+   "split": "train",
+   "root_wallet": "0xebe52a392646c9cdece4519be9797fdc1e13166b",
+   "V": 928,
+   "E": 2337,
+   "avg_deg": 5.036637931034483,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A230",
+   "split": "train",
+   "root_wallet": "0xec8dfa7a6a3145953ab4f6012ea3b1249a8a514c",
+   "V": 1443,
+   "E": 3880,
+   "avg_deg": 5.377685377685378,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A231",
+   "split": "train",
+   "root_wallet": "0xed18084cd5c2f8022efb4ce14def15be9b18d0ad",
+   "V": 1163,
+   "E": 2898,
+   "avg_deg": 4.983662940670679,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A232",
+   "split": "train",
+   "root_wallet": "0xedd1ba46f50e32a3ad992e6f9a98e8ae78a3387d",
+   "V": 625,
+   "E": 1865,
+   "avg_deg": 5.968,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A233",
+   "split": "train",
+   "root_wallet": "0xef2eec865dc3fc94c781de00ceaba1709fb7426d",
+   "V": 304,
+   "E": 739,
+   "avg_deg": 4.8618421052631575,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A234",
+   "split": "train",
+   "root_wallet": "0xefe9e4c394df7edb3bf6fbead3ce43d1fc433ffc",
+   "V": 306,
+   "E": 866,
+   "avg_deg": 5.660130718954249,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A235",
+   "split": "train",
+   "root_wallet": "0xf1b759d873c5301ed3b4b857ffd63dcda2b0b8c1",
+   "V": 1538,
+   "E": 4331,
+   "avg_deg": 5.631989596879063,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A236",
+   "split": "train",
+   "root_wallet": "0xf33b7ed1ca4faf9e9174876ca2a9a8576387aad2",
+   "V": 500,
+   "E": 1243,
+   "avg_deg": 4.972,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A237",
+   "split": "train",
+   "root_wallet": "0xf3c1ecabb59402a3c5080313d1243394ca36f338",
+   "V": 1231,
+   "E": 3590,
+   "avg_deg": 5.832656376929326,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A238",
+   "split": "train",
+   "root_wallet": "0xf4ec26d31ad32f782e121131b4f6f31efb11d5d8",
+   "V": 318,
+   "E": 707,
+   "avg_deg": 4.446540880503145,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A239",
+   "split": "train",
+   "root_wallet": "0xf5c8b0baf6fbbd3b48b270976113baff0819bfd6",
+   "V": 1789,
+   "E": 4187,
+   "avg_deg": 4.680827277808832,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A240",
+   "split": "train",
+   "root_wallet": "0xf7bb51a1d19c51bbe216dfec37c6e98d4c19f6ad",
+   "V": 1026,
+   "E": 2906,
+   "avg_deg": 5.6647173489278755,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A241",
+   "split": "train",
+   "root_wallet": "0xf8f9d178cf72c34e9346ffcd1b2acb8456fc1fd3",
+   "V": 642,
+   "E": 1571,
+   "avg_deg": 4.894080996884735,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A242",
+   "split": "train",
+   "root_wallet": "0xf9c81a29c9675d35eccd604701f4975cf633c9eb",
+   "V": 325,
+   "E": 895,
+   "avg_deg": 5.507692307692308,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A243",
+   "split": "train",
+   "root_wallet": "0xfa7293341db1b4bde418fbed5d0ad2a6fb56510f",
+   "V": 759,
+   "E": 2070,
+   "avg_deg": 5.454545454545454,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A244",
+   "split": "train",
+   "root_wallet": "0xfaa17e437b647fdf13799973f0badff15f20b50f",
+   "V": 1037,
+   "E": 2446,
+   "avg_deg": 4.717454194792671,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A245",
+   "split": "train",
+   "root_wallet": "0xfb08f838ae7a13e88c2f764ff586e59fa30d5b81",
+   "V": 1995,
+   "E": 4739,
+   "avg_deg": 4.750877192982456,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A246",
+   "split": "train",
+   "root_wallet": "0xfb19f695a48cf49dbd4546c9ee180381b34f93f4",
+   "V": 980,
+   "E": 2299,
+   "avg_deg": 4.691836734693878,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A247",
+   "split": "train",
+   "root_wallet": "0xfbe56443dce8a639299918f72da393d6d765ac36",
+   "V": 1160,
+   "E": 3595,
+   "avg_deg": 6.198275862068965,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A248",
+   "split": "train",
+   "root_wallet": "0xfc7ab212ffc9be4f9a91c87271aafc871b456ba3",
+   "V": 392,
+   "E": 1081,
+   "avg_deg": 5.51530612244898,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A249",
+   "split": "train",
+   "root_wallet": "0xfe5e1d0d7fe725bcaac0fe5777303d100dc91f63",
+   "V": 407,
+   "E": 934,
+   "avg_deg": 4.58968058968059,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A250",
+   "split": "train",
+   "root_wallet": "0xfe86e077d7ac1b6751728a6cac8ed862ba1a64ed",
+   "V": 427,
+   "E": 1020,
+   "avg_deg": 4.77751756440281,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A251",
+   "split": "train",
+   "root_wallet": "0xff0dd797780cc87006637367ac541b7e85f32174",
+   "V": 404,
+   "E": 1106,
+   "avg_deg": 5.475247524752476,
+   "T_in_G": 1.0
+  },
+  {
+   "graph_id": "A252",
+   "split": "train",
+   "root_wallet": "0xff52ac9d048ad8cb3ac71a2a081f0a61c1af1cb5",
+   "V": 899,
+   "E": 2498,
+   "avg_deg": 5.557285873192436,
+   "T_in_G": 1.0
+  }
+ ],
+ "candidate_roots": [
+  "0x01371fc6a398c93aed985701474be5918def1e12",
+  "0x01c47c4007deb3d31eead749133aeb04caa1248e",
+  "0x03218d9eff2af67cd24b4182713728c07d66b49e",
+  "0x055d260533d20fe974dc4ff41eb29669f1f1ab59",
+  "0x087f1ab1bdce956b30ce270318483eda04357231",
+  "0x08af8ebace77ae7dad57f784d42b3b846f4b6abc",
+  "0x09d58f8e067c6e55d66adf2f7e64e3297b54b4c6",
+  "0x0dbfcf9ab680edffa7b641b6d62442eb06358961",
+  "0x0e382c787b92b1d1fa526101c8181b3520db3a58",
+  "0x0e38ee901d25893b50bb24528c4be003437b9d6f",
+  "0x0eb8d6373cec3f731387613eb9b16f1b454dfbdd",
+  "0x0f1ed589791ead308b5a70ff012dabcbbf05951d",
+  "0x10b8980e10808dd123b12dd0a08526ff979e6457",
+  "0x11547edf218604bf892892ea2fc5dadf64809805",
+  "0x115fc3b5bc8f6974b4e666df2c78adbe94d661d4",
+  "0x11def27c9836dc523065d0afeb02fd6a50231b7a",
+  "0x1237a3b3fb37b812279e628161e11992a0827cfa",
+  "0x127fa030b67e3cffa3eb154f51e8146e2ad8c255",
+  "0x130c8e7945f5b3cb49b09bfca0579004169aa108",
+  "0x14243c24ecdac847aecaf35e4ac1d8f097a4e7d3",
+  "0x15475694594ba7e97a2c079079af1a337b64959e",
+  "0x1571301a854a45b4604cfee1f4692b2028bb5eea",
+  "0x167958dcba508950360cc041729ac71011db9b8b",
+  "0x1724d6dedc7d27d5aa09386dcc1d8ee101ba5276",
+  "0x17dd9d0794cb482323ac8ea784531b65208f392a",
+  "0x17f1609b610dbcf30b0d42491940ddd0c92a8770",
+  "0x1989c0d517768fbf94f0246d02847227e2496a84",
+  "0x1b053c5c4961aa8eb546ccb6f788deed27256d18",
+  "0x1b4777db9764ec733dcb8ca6244eaa7e554ddf0a",
+  "0x1b991b80249c599c2862424e3aa97c04ef51d6b1",
+  "0x1c5768b89e85d4abed51816b0da723afc5c0e4cf",
+  "0x1c66cbdde725d97f69ea0dee27b0df492abbdf3a",
+  "0x1cebac8d46ed70b872fb4d8bdb635a562889b489",
+  "0x1e217fab764f7ff5cc0b9f6774cd9dc0e192fc3f",
+  "0x1f2c78bc4c5e0fc606dc40f7c42598f9eb21622a",
+  "0x1fb293c8e7916aa7cf2c07a0fbd3419fb4bb95ee",
+  "0x2069fe5c5beaf44db81aed0a281512e40d3f809b",
+  "0x206b4af321f2b1f2bcb9ad84d0e00ee954659c24",
+  "0x20ae14aa92be2c2829cda14b03ee21901956d5e5",
+  "0x21645d77cb0f27ae3d3d6b55d5d1036ba7e2c296",
+  "0x217d8f91f55ea7b5f6b03e13b921819fb481bed6",
+  "0x2361d47a3e74b12fc5fc264dc46142cf0fd40c56",
+  "0x245f7c1d332dcd38364eceb064182a5094e6857d",
+  "0x246691d95611bfd8018283337d29dab1880247da",
+  "0x26540af18554c4695e5bd73440657ba084522470",
+  "0x26b4cca53786b28f94b2d0ad6a50ddc60946a344",
+  "0x27456f1e0f6ae0551ff4aa7b39bc83c2df78f3b8",
+  "0x282139ac860171845950994915da8cb1016e14ab",
+  "0x2826b7a67ad6ff6849f52ce5dc9c4cb2efc908bf",
+  "0x283ecc0bc2fd9e965322b8f23995567a93a66baf",
+  "0x2888a99977f83045e120b04ac3343e245b07080e",
+  "0x294cb29ea40ea4795bdc946298eb9f287aeb688b",
+  "0x2959f76f1a6dea37ef382186ab0572ed5c440eeb",
+  "0x2999632055c7928d30f29705ec3afab79dfe40a8",
+  "0x29bbb594ae2ee99e5b46ce6ec3c6de1cb395a455",
+  "0x2ae367e12a9ba1ff68be9cbb92cddb8811a32f32",
+  "0x2c3b7bb0bfafb7f1f550a110d6e85c1d676c3806",
+  "0x2cfb3ee4b5a9881bc39c0c414de9636ab3b19e4c",
+  "0x2d078c3213ab26b0466a61ff6310d6d02d366236",
+  "0x2ef1c75a46c787d21a4b9da6a61d8a289dd9b4b3",
+  "0x347aabfb9da15b7d146d07012dddf65a548b030f",
+  "0x349da6329917adfd30079c0f7b1099c27e2aff9e",
+  "0x37939702ace2619fff789a3d3998ae701fe00464",
+  "0x3832b4d798c741470fdd9cee5b38873a1dc04f60",
+  "0x38a971f034d63e0659b1838723dcbb4282b2dfcd",
+  "0x39dc73f3047199db07be8a9a49ffc6180ad2ddc2",
+  "0x3b4f9caa2c553cc6c0d2012ea4af8751da60c9a1",
+  "0x3cd052d947b04eebbf60451498a033fb73aa4127",
+  "0x3d0d38b48037c7f2650785b03f4a4495007488e2",
+  "0x3e1f9eab5eff3b946e700c20ce1d759d4a818608",
+  "0x3e662242ff6e663ad42a399669efb3740786fd4d",
+  "0x3f50a10c7cdc2c8159196581827963f32678ea69",
+  "0x4027105c4237aa1e8210db62e62d34708c9568fb",
+  "0x46ca7d11f41fb28f6b9a54b7a45aefec55b115ed",
+  "0x47a5b86fc8a20d70c7332578cfe81b8afe12ea37",
+  "0x480b1f08e126d6a447c3b9d7f16333a22b4b7206",
+  "0x48a259122421ee3a1b6e268c446e4624d8bb6f57",
+  "0x48d2d08007da9450f2ca175a44e16e4ce56e98b5",
+  "0x491914175dcc143376c08d6d6a5b76dc89791799",
+  "0x496de9ec5c2f5eabbb2292e135ef3f1df541bb38",
+  "0x4a26b856e9eb9db65ec5acb93214eabbcbe3a749",
+  "0x4b635b4deb29f749c80c0bf0a2531aa55c832283",
+  "0x4beb5f6da07579d5e432a309df1bf2a60b85e806",
+  "0x4cb823e1e39311a1c6c1bed56751cef22b3cc115",
+  "0x4fcaf026c461dc4d3b87a8d3d02b98adb187ac89",
+  "0x503cb2f55b499d3dccb412a46299ea02f83462f0",
+  "0x5414bead164792eb0a587e66e2bb1796dcdfa903",
+  "0x54a8655fbf0c5b1ef21ec20fd9366a003c6d9f8d",
+  "0x54d5412e19618eafc1c937a0343393d13acc8d26",
+  "0x55e1f8745f66ae18e10d299cfc4d491bdab3ac34",
+  "0x56c626ba3b996842b966397c9e060d0512dff84e",
+  "0x575e2f512f2e8f7b91e6b462f9d44e0613afe437",
+  "0x5b955f807dd62e1607d191f26c076f2279425c77",
+  "0x5bb1a72ffbdbfa85474c3528b417b2b85fad90e1",
+  "0x5c492f38b5485af2ed23e9b6758f5cb82b477598",
+  "0x5ccd42d8390d9f9a2fde523df251685bb9a31e31",
+  "0x5e6b56773322e9e4722cb7d8092af6a93ab29c9f",
+  "0x5f5f7f56aef832edd679a25dd9fe0602521a0d39",
+  "0x5fe5ba4dc690eadc7e284cde5c679301f0809be9",
+  "0x603e087cd14f0786246568f240d2a0811eecc221",
+  "0x6057219fbaa4197fe892ee3036cdfc5faf76d185",
+  "0x6120d6da41d0c71f12abc3058614d275fe377030",
+  "0x6122f011d9987726f32051f29dab2fd500af90ba",
+  "0x61275b6844ef196925fb1ac6c8835b8e3c421582",
+  "0x61edd3e5bde6c3be6805058d4484d5e53a3b4e8e",
+  "0x62f241b54eec2cc1e5d0fbe31930d5d40e5dceaa",
+  "0x6315ba22d61e80302a5cc2c69359b69aa447fb85",
+  "0x636c6f6fc8f415a11614cc1d89bac6f1448c930d",
+  "0x64bf1e3d22d6ecc0f34913e5c3e7d827b6d28cb0",
+  "0x654dfe22f06e49463d3e0b6c3322a59bbc8a0d29",
+  "0x67edd594f7fce088c333861bb1fe82b51beae331",
+  "0x68db8843daa78b6ed6c33fa5c54b799124c6faae",
+  "0x68f65a470c74bd7ceae0de752653641382ca6c58",
+  "0x6b180a0cc47c7396399e433b6797b5893aa9ef32",
+  "0x6dc03b56dd3ca2000488991a22b32a7174503905",
+  "0x6f29e98225c5a8acd35be140290f70b3111991f7",
+  "0x701857a636f2917486563c2ddf53d56ce752d012",
+  "0x702a56be0ac9ba4ac24955ba847389d032110aaf",
+  "0x70400b8d48a8e9284865cdbf5e1d3e5bbabab137",
+  "0x719fe825129a651c01c6c434a536e89ebf5c632a",
+  "0x71d3328e63e96127db069101bbf5dd802ab23270",
+  "0x759cb3daa2384f6d03b618faffb839b8cecd7b3f",
+  "0x76866f56ad628efc6ab307f08e93a2d0d4e67ed4",
+  "0x77626d671b518e7d3601f9219f6f84ba6a3a8199",
+  "0x784772fb1ca69444a3f1b69e4eeea851bc522062",
+  "0x790b38b9be9afc0213773f4807ce5e320e4af11b",
+  "0x799d67e8042f4be88ca49872019592ee6d721631",
+  "0x7aba45c272fb4bc31bffccec8d19e5f9cd602858",
+  "0x7c605fbcadf784e6698bf14c5ad7a0c24cb62373",
+  "0x7c959ac7eb3a1f44bdc1465c74e09ca7a9bdcaf2",
+  "0x7ca6c8cb491e240cd7c48ed98efa542a9a49b2cc",
+  "0x7eb01babf82177ad83267de5d2b71e8b9c87b9ef",
+  "0x7fe1c4829aeb3424145e32466b9b609beed96365",
+  "0x814e6c5b9970e3e7745a446d0fb7dca3d3c6dbb0",
+  "0x83551a95a57e5e713b7025965ed76ef1729dfa6d",
+  "0x83881530fa1a08a84acc59aefd978a1b2bf6bbc7",
+  "0x84d8d7023b93fc09eef7562b2c1472cedf281341",
+  "0x853b99247ceef9e928548c3d5e0140ea787122db",
+  "0x86a21cd4b234b012d0a1c13086fe94eafaa06ce2",
+  "0x87b2aceb418cd5c4e7592d85475f3915ff170ced",
+  "0x87b47039ff4691cf15c48e28459cac07357ed7d8",
+  "0x89c668463f3e79794fba705f4457f4b623229ff2",
+  "0x89c9820387bdbe71d70b461a74740bb2fc6823a3",
+  "0x89e7020f8a36f7fc0b327fc807a5337e7ce40de6",
+  "0x89f6be3a2c4e33a252557f09a86b25a66f11513b",
+  "0x8a0c681d0b9c5faebd71bf1c55791a718edb6d5c",
+  "0x8c7d639ce3b23cfef6c9ed2a3d591c9b9b34800d",
+  "0x8d15deb3c3bf345e2331cb78525f9d2ac03d2254",
+  "0x8ec30ab7fd71f4072a173c032418515faae48191",
+  "0x90b9c57e764d6acc8cc812fafc3c2787694aa674",
+  "0x91cd8de4c456ff203b94a254f94e3e3af6e22bd2",
+  "0x9200772f7d40f91cf54c615a442045ab9d1fe02a",
+  "0x92963f392d0f4fe6d7115f31935ec72cbf6dac76",
+  "0x942bbe7de979591c4831d885304c57ed68facf29",
+  "0x9508a33e38c30749b5e64d5065b6bf6ef0d59bea",
+  "0x95110c571120cd8041d958bb93556d9776621377",
+  "0x966a966c157abd7193ee56671e838aec21bd9a44",
+  "0x969fd54bd436d922c6684f34c93ff5e828ef37d1",
+  "0x96dc01d0e7c6f8ba4a8ffa9460c681bc5c262aaf",
+  "0x9730f8d781c7c8de0fc5fa5d593e4b1f703de4b3",
+  "0x985a9690a025f1a03d0beabc61bfcb0ec654b2f4",
+  "0x997bd42ac30cbd952012fdeef4287fa17bacc99f",
+  "0x999abc2347d09be9e649f84b9c1d96cecef6e183",
+  "0x9bbbc6c93c5b8cd7d700cce625b8e3d60d4beb88",
+  "0x9cc4f676ddae886b56ebfe4130e4409ce8f0ae34",
+  "0x9d295ecbb0f257abab47fba12449a156ce03c977",
+  "0x9e5c2373f8041bd9554ab4a38c20268dd9da4a70",
+  "0x9fce569bcc84164fdde4bb255ecd1f9e166ec2e4",
+  "0x9ff4fdb9a83423d502fb7ab25c641fd3a0960f18",
+  "0xa111464283b8ab606c75aa0d6a0e992690299025",
+  "0xa11fd29387642525aaf8c420751df6c5431a5071",
+  "0xa19d3ef8caf039708d93cd6f4e9ade8cab7daac7",
+  "0xa3683fe9d9c8e667d848023df6374f99dace3df5",
+  "0xa38015706f495db88c176b0093592b809bce86f4",
+  "0xa3dbfe118cd9bf1e6da67622e555a8e9b4d6b434",
+  "0xa4271e0161215fe15a48c96297bf8a1127bf0045",
+  "0xa53239d86623c373948fe119261022969a3f7c2d",
+  "0xa8c918bba701c9bbe3d21bab916f892b761baf0b",
+  "0xa9eb17d134bfccf1283acb3039b857d9ccc27ddd",
+  "0xab7a934b1cd3a71e4bbdd253da19bf0e7e9412e8",
+  "0xacd8d7aef748ff01b313317c2723dab9da3dbe96",
+  "0xada5eb0a2aa0dd066f9f7929922e2dff4c41b1c1",
+  "0xaea3aef42c788e7a9a377e38218c6d285b7d0827",
+  "0xb05f69c56c1b92bbde56539f4a8fb2b00d77932e",
+  "0xb19888c60372d1cb48538c0fca2ddf6e1ca09571",
+  "0xb2078ddc72f98d740e3a3100f28705dfd89d409e",
+  "0xb2680af263d9bbd57c4c752831480b9e17bdd452",
+  "0xb2689c0af56254f9b6ca22848416c66a0b939dcc",
+  "0xb349a06efb587c72c2a82798e9e1ba72ddbfd2e0",
+  "0xb46df057f9485f0b3c824809e3f9cd6d106f3751",
+  "0xb5954e305ecee6cb8e30edf59438301bfe734fe3",
+  "0xb5ecfebd77324449795b7178f6f01ff8a88db92c",
+  "0xb5ff37e9a2a36718aabbb43da17bcd5b3765dffb",
+  "0xb8c94a44ac58574aee0ad60b4aa2ccfb8c0b0ea8",
+  "0xbae33b217bcc34c00cd28f5f82a81b94660201c9",
+  "0xbb36545c0c33e871c20d376ce7e775e201466337",
+  "0xbc5236b48a7c11d9c5eb36b15473b860d7e79582",
+  "0xbd3ac03bf90108ae7b319495648c5b4dcccbbde7",
+  "0xbd72f51b4fea3d808f94e7f316a92feb8a63a002",
+  "0xc0e8c797a3390f6380adcbfaa43b51b2db590aca",
+  "0xc13019b5f4a760dd2d30cb50a0127d1d440571c2",
+  "0xc2daa3a74a481d9dd29c6f361aae677e0d6759ad",
+  "0xc2fce6d8e687f35e43dcd4b0c09ebd37aa6e8f41",
+  "0xc348cae7f14b9b39da5a364d18eeb1ce1a75c64f",
+  "0xc43f9365a1d3cb03322eebf1732974e621ae0a7f",
+  "0xc5ff2314db014438b8ad31ee13f1b3d77c502a86",
+  "0xc6bddc45287245d67ac5693cd86a6795ae214f6b",
+  "0xc6f25c39aa9ec59e7d2355c0b34ff62f62f79491",
+  "0xc84f3bc0caca58388b349a82a97d7f43ccffaa1f",
+  "0xc8d24fbd632e1a8d3f5a7539d7e7c0dac177c261",
+  "0xc8f29c2a2c4640be013378b30a2280dbe643fc47",
+  "0xca737d0495c67375bc0f253bce74190ab533d920",
+  "0xcd85a2268d09d723fc1914e0875d9a7718465f10",
+  "0xcdc5d874df2113a013923e0d916bc5ea82005e02",
+  "0xcef628b6f089382a3e5466c977cd0cb412ee2736",
+  "0xcff4b12d4fdac0f9c17a10379dc7977bccab8d1a",
+  "0xd1e619399c91ea8d9ff5b97420f364486c2aed78",
+  "0xd24de409ce433fc2f4da78496bedf59395d95642",
+  "0xd35ec73bed55ed7a3b3d08bab2788113642a4d58",
+  "0xd3ec8857a3bdd9a3506a1134fd8dac84deae22ed",
+  "0xd5b934d2310f53d6aaef1d8e9743519b4dd73617",
+  "0xd6de4734532d3b13f4f22c2358121a5ceb1fa4ae",
+  "0xd8835cb071aaf9b56b1ad296415e5e3a17a9ad8e",
+  "0xd8f7dcda0058b1dc75d938b155d9f2e87980a15a",
+  "0xdb00592978c3dd6f1cb855af5fcf1e0b07843218",
+  "0xdb5cb7e4b5a21ee75c93e56fb62a02211a4e324b",
+  "0xdc27569e88ce73221a272c4746f429d344ab3e62",
+  "0xe143b8becadc6edb5c958f5117a3cad0749eb396",
+  "0xe2ad8ee1d76fd8e0239deaf50904cb191ec87aa0",
+  "0xe3cd34c662e89d961d56ef0eea545437d41ab900",
+  "0xe51d7e00493df2b14dd23f260ff977f01352a901",
+  "0xe5704985aea10a22b10580a47810a97d8bb3baff",
+  "0xe5c59c5934d01855fb67eed266216705241cd180",
+  "0xe6bbe83a26ce19e745f079c4b749a89e0fff6057",
+  "0xe74069c4a64d316126dd785da5b9688dfa6a28a5",
+  "0xe7ff6c7f9a109475f73850e8e8e6ee8f700c2b1d",
+  "0xe87050c167196e3cd620f4a68bab131bb9cea47e",
+  "0xeb95a1d93967e1a8906395f8d7d6738d30e95b25",
+  "0xebe52a392646c9cdece4519be9797fdc1e13166b",
+  "0xec8dfa7a6a3145953ab4f6012ea3b1249a8a514c",
+  "0xed18084cd5c2f8022efb4ce14def15be9b18d0ad",
+  "0xedd1ba46f50e32a3ad992e6f9a98e8ae78a3387d",
+  "0xef2eec865dc3fc94c781de00ceaba1709fb7426d",
+  "0xefe9e4c394df7edb3bf6fbead3ce43d1fc433ffc",
+  "0xf1b759d873c5301ed3b4b857ffd63dcda2b0b8c1",
+  "0xf33b7ed1ca4faf9e9174876ca2a9a8576387aad2",
+  "0xf3c1ecabb59402a3c5080313d1243394ca36f338",
+  "0xf4ec26d31ad32f782e121131b4f6f31efb11d5d8",
+  "0xf5c8b0baf6fbbd3b48b270976113baff0819bfd6",
+  "0xf7bb51a1d19c51bbe216dfec37c6e98d4c19f6ad",
+  "0xf8f9d178cf72c34e9346ffcd1b2acb8456fc1fd3",
+  "0xf9c81a29c9675d35eccd604701f4975cf633c9eb",
+  "0xfa7293341db1b4bde418fbed5d0ad2a6fb56510f",
+  "0xfaa17e437b647fdf13799973f0badff15f20b50f",
+  "0xfb08f838ae7a13e88c2f764ff586e59fa30d5b81",
+  "0xfb19f695a48cf49dbd4546c9ee180381b34f93f4",
+  "0xfbe56443dce8a639299918f72da393d6d765ac36",
+  "0xfc7ab212ffc9be4f9a91c87271aafc871b456ba3",
+  "0xfe52f198a347f1c02f95af4370e141660302c30c",
+  "0xfe5e1d0d7fe725bcaac0fe5777303d100dc91f63",
+  "0xfe86e077d7ac1b6751728a6cac8ed862ba1a64ed",
+  "0xff0dd797780cc87006637367ac541b7e85f32174",
+  "0xff52ac9d048ad8cb3ac71a2a081f0a61c1af1cb5"
+ ]
+}

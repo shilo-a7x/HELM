@@ -1,0 +1,1520 @@
+[
+  {
+    "graph_id": "A000",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A000/G.edgelist",
+    "T_path": "data/forsage_extra/A000/T.edgelist"
+  },
+  {
+    "graph_id": "A001",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A001/G.edgelist",
+    "T_path": "data/forsage_extra/A001/T.edgelist"
+  },
+  {
+    "graph_id": "A002",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A002/G.edgelist",
+    "T_path": "data/forsage_extra/A002/T.edgelist"
+  },
+  {
+    "graph_id": "A003",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A003/G.edgelist",
+    "T_path": "data/forsage_extra/A003/T.edgelist"
+  },
+  {
+    "graph_id": "A004",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A004/G.edgelist",
+    "T_path": "data/forsage_extra/A004/T.edgelist"
+  },
+  {
+    "graph_id": "A005",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A005/G.edgelist",
+    "T_path": "data/forsage_extra/A005/T.edgelist"
+  },
+  {
+    "graph_id": "A006",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A006/G.edgelist",
+    "T_path": "data/forsage_extra/A006/T.edgelist"
+  },
+  {
+    "graph_id": "A007",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A007/G.edgelist",
+    "T_path": "data/forsage_extra/A007/T.edgelist"
+  },
+  {
+    "graph_id": "A008",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A008/G.edgelist",
+    "T_path": "data/forsage_extra/A008/T.edgelist"
+  },
+  {
+    "graph_id": "A009",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A009/G.edgelist",
+    "T_path": "data/forsage_extra/A009/T.edgelist"
+  },
+  {
+    "graph_id": "A010",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A010/G.edgelist",
+    "T_path": "data/forsage_extra/A010/T.edgelist"
+  },
+  {
+    "graph_id": "A011",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A011/G.edgelist",
+    "T_path": "data/forsage_extra/A011/T.edgelist"
+  },
+  {
+    "graph_id": "A012",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A012/G.edgelist",
+    "T_path": "data/forsage_extra/A012/T.edgelist"
+  },
+  {
+    "graph_id": "A013",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A013/G.edgelist",
+    "T_path": "data/forsage_extra/A013/T.edgelist"
+  },
+  {
+    "graph_id": "A014",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A014/G.edgelist",
+    "T_path": "data/forsage_extra/A014/T.edgelist"
+  },
+  {
+    "graph_id": "A015",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A015/G.edgelist",
+    "T_path": "data/forsage_extra/A015/T.edgelist"
+  },
+  {
+    "graph_id": "A016",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A016/G.edgelist",
+    "T_path": "data/forsage_extra/A016/T.edgelist"
+  },
+  {
+    "graph_id": "A017",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A017/G.edgelist",
+    "T_path": "data/forsage_extra/A017/T.edgelist"
+  },
+  {
+    "graph_id": "A018",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A018/G.edgelist",
+    "T_path": "data/forsage_extra/A018/T.edgelist"
+  },
+  {
+    "graph_id": "A019",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A019/G.edgelist",
+    "T_path": "data/forsage_extra/A019/T.edgelist"
+  },
+  {
+    "graph_id": "A020",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A020/G.edgelist",
+    "T_path": "data/forsage_extra/A020/T.edgelist"
+  },
+  {
+    "graph_id": "A021",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A021/G.edgelist",
+    "T_path": "data/forsage_extra/A021/T.edgelist"
+  },
+  {
+    "graph_id": "A022",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A022/G.edgelist",
+    "T_path": "data/forsage_extra/A022/T.edgelist"
+  },
+  {
+    "graph_id": "A023",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A023/G.edgelist",
+    "T_path": "data/forsage_extra/A023/T.edgelist"
+  },
+  {
+    "graph_id": "A024",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A024/G.edgelist",
+    "T_path": "data/forsage_extra/A024/T.edgelist"
+  },
+  {
+    "graph_id": "A025",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A025/G.edgelist",
+    "T_path": "data/forsage_extra/A025/T.edgelist"
+  },
+  {
+    "graph_id": "A026",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A026/G.edgelist",
+    "T_path": "data/forsage_extra/A026/T.edgelist"
+  },
+  {
+    "graph_id": "A027",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A027/G.edgelist",
+    "T_path": "data/forsage_extra/A027/T.edgelist"
+  },
+  {
+    "graph_id": "A028",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A028/G.edgelist",
+    "T_path": "data/forsage_extra/A028/T.edgelist"
+  },
+  {
+    "graph_id": "A029",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A029/G.edgelist",
+    "T_path": "data/forsage_extra/A029/T.edgelist"
+  },
+  {
+    "graph_id": "A030",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A030/G.edgelist",
+    "T_path": "data/forsage_extra/A030/T.edgelist"
+  },
+  {
+    "graph_id": "A031",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A031/G.edgelist",
+    "T_path": "data/forsage_extra/A031/T.edgelist"
+  },
+  {
+    "graph_id": "A032",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A032/G.edgelist",
+    "T_path": "data/forsage_extra/A032/T.edgelist"
+  },
+  {
+    "graph_id": "A033",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A033/G.edgelist",
+    "T_path": "data/forsage_extra/A033/T.edgelist"
+  },
+  {
+    "graph_id": "A034",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A034/G.edgelist",
+    "T_path": "data/forsage_extra/A034/T.edgelist"
+  },
+  {
+    "graph_id": "A035",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A035/G.edgelist",
+    "T_path": "data/forsage_extra/A035/T.edgelist"
+  },
+  {
+    "graph_id": "A036",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A036/G.edgelist",
+    "T_path": "data/forsage_extra/A036/T.edgelist"
+  },
+  {
+    "graph_id": "A037",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A037/G.edgelist",
+    "T_path": "data/forsage_extra/A037/T.edgelist"
+  },
+  {
+    "graph_id": "A038",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A038/G.edgelist",
+    "T_path": "data/forsage_extra/A038/T.edgelist"
+  },
+  {
+    "graph_id": "A039",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A039/G.edgelist",
+    "T_path": "data/forsage_extra/A039/T.edgelist"
+  },
+  {
+    "graph_id": "A040",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A040/G.edgelist",
+    "T_path": "data/forsage_extra/A040/T.edgelist"
+  },
+  {
+    "graph_id": "A041",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A041/G.edgelist",
+    "T_path": "data/forsage_extra/A041/T.edgelist"
+  },
+  {
+    "graph_id": "A042",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A042/G.edgelist",
+    "T_path": "data/forsage_extra/A042/T.edgelist"
+  },
+  {
+    "graph_id": "A043",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A043/G.edgelist",
+    "T_path": "data/forsage_extra/A043/T.edgelist"
+  },
+  {
+    "graph_id": "A044",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A044/G.edgelist",
+    "T_path": "data/forsage_extra/A044/T.edgelist"
+  },
+  {
+    "graph_id": "A045",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A045/G.edgelist",
+    "T_path": "data/forsage_extra/A045/T.edgelist"
+  },
+  {
+    "graph_id": "A046",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A046/G.edgelist",
+    "T_path": "data/forsage_extra/A046/T.edgelist"
+  },
+  {
+    "graph_id": "A047",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A047/G.edgelist",
+    "T_path": "data/forsage_extra/A047/T.edgelist"
+  },
+  {
+    "graph_id": "A048",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A048/G.edgelist",
+    "T_path": "data/forsage_extra/A048/T.edgelist"
+  },
+  {
+    "graph_id": "A049",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A049/G.edgelist",
+    "T_path": "data/forsage_extra/A049/T.edgelist"
+  },
+  {
+    "graph_id": "A050",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A050/G.edgelist",
+    "T_path": "data/forsage_extra/A050/T.edgelist"
+  },
+  {
+    "graph_id": "A051",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A051/G.edgelist",
+    "T_path": "data/forsage_extra/A051/T.edgelist"
+  },
+  {
+    "graph_id": "A052",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A052/G.edgelist",
+    "T_path": "data/forsage_extra/A052/T.edgelist"
+  },
+  {
+    "graph_id": "A053",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A053/G.edgelist",
+    "T_path": "data/forsage_extra/A053/T.edgelist"
+  },
+  {
+    "graph_id": "A054",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A054/G.edgelist",
+    "T_path": "data/forsage_extra/A054/T.edgelist"
+  },
+  {
+    "graph_id": "A055",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A055/G.edgelist",
+    "T_path": "data/forsage_extra/A055/T.edgelist"
+  },
+  {
+    "graph_id": "A056",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A056/G.edgelist",
+    "T_path": "data/forsage_extra/A056/T.edgelist"
+  },
+  {
+    "graph_id": "A057",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A057/G.edgelist",
+    "T_path": "data/forsage_extra/A057/T.edgelist"
+  },
+  {
+    "graph_id": "A058",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A058/G.edgelist",
+    "T_path": "data/forsage_extra/A058/T.edgelist"
+  },
+  {
+    "graph_id": "A059",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A059/G.edgelist",
+    "T_path": "data/forsage_extra/A059/T.edgelist"
+  },
+  {
+    "graph_id": "A060",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A060/G.edgelist",
+    "T_path": "data/forsage_extra/A060/T.edgelist"
+  },
+  {
+    "graph_id": "A061",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A061/G.edgelist",
+    "T_path": "data/forsage_extra/A061/T.edgelist"
+  },
+  {
+    "graph_id": "A062",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A062/G.edgelist",
+    "T_path": "data/forsage_extra/A062/T.edgelist"
+  },
+  {
+    "graph_id": "A063",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A063/G.edgelist",
+    "T_path": "data/forsage_extra/A063/T.edgelist"
+  },
+  {
+    "graph_id": "A064",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A064/G.edgelist",
+    "T_path": "data/forsage_extra/A064/T.edgelist"
+  },
+  {
+    "graph_id": "A065",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A065/G.edgelist",
+    "T_path": "data/forsage_extra/A065/T.edgelist"
+  },
+  {
+    "graph_id": "A066",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A066/G.edgelist",
+    "T_path": "data/forsage_extra/A066/T.edgelist"
+  },
+  {
+    "graph_id": "A067",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A067/G.edgelist",
+    "T_path": "data/forsage_extra/A067/T.edgelist"
+  },
+  {
+    "graph_id": "A068",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A068/G.edgelist",
+    "T_path": "data/forsage_extra/A068/T.edgelist"
+  },
+  {
+    "graph_id": "A069",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A069/G.edgelist",
+    "T_path": "data/forsage_extra/A069/T.edgelist"
+  },
+  {
+    "graph_id": "A070",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A070/G.edgelist",
+    "T_path": "data/forsage_extra/A070/T.edgelist"
+  },
+  {
+    "graph_id": "A071",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A071/G.edgelist",
+    "T_path": "data/forsage_extra/A071/T.edgelist"
+  },
+  {
+    "graph_id": "A072",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A072/G.edgelist",
+    "T_path": "data/forsage_extra/A072/T.edgelist"
+  },
+  {
+    "graph_id": "A073",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A073/G.edgelist",
+    "T_path": "data/forsage_extra/A073/T.edgelist"
+  },
+  {
+    "graph_id": "A074",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A074/G.edgelist",
+    "T_path": "data/forsage_extra/A074/T.edgelist"
+  },
+  {
+    "graph_id": "A075",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A075/G.edgelist",
+    "T_path": "data/forsage_extra/A075/T.edgelist"
+  },
+  {
+    "graph_id": "A076",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A076/G.edgelist",
+    "T_path": "data/forsage_extra/A076/T.edgelist"
+  },
+  {
+    "graph_id": "A077",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A077/G.edgelist",
+    "T_path": "data/forsage_extra/A077/T.edgelist"
+  },
+  {
+    "graph_id": "A078",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A078/G.edgelist",
+    "T_path": "data/forsage_extra/A078/T.edgelist"
+  },
+  {
+    "graph_id": "A079",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A079/G.edgelist",
+    "T_path": "data/forsage_extra/A079/T.edgelist"
+  },
+  {
+    "graph_id": "A080",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A080/G.edgelist",
+    "T_path": "data/forsage_extra/A080/T.edgelist"
+  },
+  {
+    "graph_id": "A081",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A081/G.edgelist",
+    "T_path": "data/forsage_extra/A081/T.edgelist"
+  },
+  {
+    "graph_id": "A082",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A082/G.edgelist",
+    "T_path": "data/forsage_extra/A082/T.edgelist"
+  },
+  {
+    "graph_id": "A083",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A083/G.edgelist",
+    "T_path": "data/forsage_extra/A083/T.edgelist"
+  },
+  {
+    "graph_id": "A084",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A084/G.edgelist",
+    "T_path": "data/forsage_extra/A084/T.edgelist"
+  },
+  {
+    "graph_id": "A085",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A085/G.edgelist",
+    "T_path": "data/forsage_extra/A085/T.edgelist"
+  },
+  {
+    "graph_id": "A086",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A086/G.edgelist",
+    "T_path": "data/forsage_extra/A086/T.edgelist"
+  },
+  {
+    "graph_id": "A087",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A087/G.edgelist",
+    "T_path": "data/forsage_extra/A087/T.edgelist"
+  },
+  {
+    "graph_id": "A088",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A088/G.edgelist",
+    "T_path": "data/forsage_extra/A088/T.edgelist"
+  },
+  {
+    "graph_id": "A089",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A089/G.edgelist",
+    "T_path": "data/forsage_extra/A089/T.edgelist"
+  },
+  {
+    "graph_id": "A090",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A090/G.edgelist",
+    "T_path": "data/forsage_extra/A090/T.edgelist"
+  },
+  {
+    "graph_id": "A091",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A091/G.edgelist",
+    "T_path": "data/forsage_extra/A091/T.edgelist"
+  },
+  {
+    "graph_id": "A092",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A092/G.edgelist",
+    "T_path": "data/forsage_extra/A092/T.edgelist"
+  },
+  {
+    "graph_id": "A093",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A093/G.edgelist",
+    "T_path": "data/forsage_extra/A093/T.edgelist"
+  },
+  {
+    "graph_id": "A094",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A094/G.edgelist",
+    "T_path": "data/forsage_extra/A094/T.edgelist"
+  },
+  {
+    "graph_id": "A095",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A095/G.edgelist",
+    "T_path": "data/forsage_extra/A095/T.edgelist"
+  },
+  {
+    "graph_id": "A096",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A096/G.edgelist",
+    "T_path": "data/forsage_extra/A096/T.edgelist"
+  },
+  {
+    "graph_id": "A097",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A097/G.edgelist",
+    "T_path": "data/forsage_extra/A097/T.edgelist"
+  },
+  {
+    "graph_id": "A098",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A098/G.edgelist",
+    "T_path": "data/forsage_extra/A098/T.edgelist"
+  },
+  {
+    "graph_id": "A099",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A099/G.edgelist",
+    "T_path": "data/forsage_extra/A099/T.edgelist"
+  },
+  {
+    "graph_id": "A100",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A100/G.edgelist",
+    "T_path": "data/forsage_extra/A100/T.edgelist"
+  },
+  {
+    "graph_id": "A101",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A101/G.edgelist",
+    "T_path": "data/forsage_extra/A101/T.edgelist"
+  },
+  {
+    "graph_id": "A102",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A102/G.edgelist",
+    "T_path": "data/forsage_extra/A102/T.edgelist"
+  },
+  {
+    "graph_id": "A103",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A103/G.edgelist",
+    "T_path": "data/forsage_extra/A103/T.edgelist"
+  },
+  {
+    "graph_id": "A104",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A104/G.edgelist",
+    "T_path": "data/forsage_extra/A104/T.edgelist"
+  },
+  {
+    "graph_id": "A105",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A105/G.edgelist",
+    "T_path": "data/forsage_extra/A105/T.edgelist"
+  },
+  {
+    "graph_id": "A106",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A106/G.edgelist",
+    "T_path": "data/forsage_extra/A106/T.edgelist"
+  },
+  {
+    "graph_id": "A107",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A107/G.edgelist",
+    "T_path": "data/forsage_extra/A107/T.edgelist"
+  },
+  {
+    "graph_id": "A108",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A108/G.edgelist",
+    "T_path": "data/forsage_extra/A108/T.edgelist"
+  },
+  {
+    "graph_id": "A109",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A109/G.edgelist",
+    "T_path": "data/forsage_extra/A109/T.edgelist"
+  },
+  {
+    "graph_id": "A110",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A110/G.edgelist",
+    "T_path": "data/forsage_extra/A110/T.edgelist"
+  },
+  {
+    "graph_id": "A111",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A111/G.edgelist",
+    "T_path": "data/forsage_extra/A111/T.edgelist"
+  },
+  {
+    "graph_id": "A112",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A112/G.edgelist",
+    "T_path": "data/forsage_extra/A112/T.edgelist"
+  },
+  {
+    "graph_id": "A113",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A113/G.edgelist",
+    "T_path": "data/forsage_extra/A113/T.edgelist"
+  },
+  {
+    "graph_id": "A114",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A114/G.edgelist",
+    "T_path": "data/forsage_extra/A114/T.edgelist"
+  },
+  {
+    "graph_id": "A115",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A115/G.edgelist",
+    "T_path": "data/forsage_extra/A115/T.edgelist"
+  },
+  {
+    "graph_id": "A116",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A116/G.edgelist",
+    "T_path": "data/forsage_extra/A116/T.edgelist"
+  },
+  {
+    "graph_id": "A117",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A117/G.edgelist",
+    "T_path": "data/forsage_extra/A117/T.edgelist"
+  },
+  {
+    "graph_id": "A118",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A118/G.edgelist",
+    "T_path": "data/forsage_extra/A118/T.edgelist"
+  },
+  {
+    "graph_id": "A119",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A119/G.edgelist",
+    "T_path": "data/forsage_extra/A119/T.edgelist"
+  },
+  {
+    "graph_id": "A120",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A120/G.edgelist",
+    "T_path": "data/forsage_extra/A120/T.edgelist"
+  },
+  {
+    "graph_id": "A121",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A121/G.edgelist",
+    "T_path": "data/forsage_extra/A121/T.edgelist"
+  },
+  {
+    "graph_id": "A122",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A122/G.edgelist",
+    "T_path": "data/forsage_extra/A122/T.edgelist"
+  },
+  {
+    "graph_id": "A123",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A123/G.edgelist",
+    "T_path": "data/forsage_extra/A123/T.edgelist"
+  },
+  {
+    "graph_id": "A124",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A124/G.edgelist",
+    "T_path": "data/forsage_extra/A124/T.edgelist"
+  },
+  {
+    "graph_id": "A125",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A125/G.edgelist",
+    "T_path": "data/forsage_extra/A125/T.edgelist"
+  },
+  {
+    "graph_id": "A126",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A126/G.edgelist",
+    "T_path": "data/forsage_extra/A126/T.edgelist"
+  },
+  {
+    "graph_id": "A127",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A127/G.edgelist",
+    "T_path": "data/forsage_extra/A127/T.edgelist"
+  },
+  {
+    "graph_id": "A128",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A128/G.edgelist",
+    "T_path": "data/forsage_extra/A128/T.edgelist"
+  },
+  {
+    "graph_id": "A129",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A129/G.edgelist",
+    "T_path": "data/forsage_extra/A129/T.edgelist"
+  },
+  {
+    "graph_id": "A130",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A130/G.edgelist",
+    "T_path": "data/forsage_extra/A130/T.edgelist"
+  },
+  {
+    "graph_id": "A131",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A131/G.edgelist",
+    "T_path": "data/forsage_extra/A131/T.edgelist"
+  },
+  {
+    "graph_id": "A132",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A132/G.edgelist",
+    "T_path": "data/forsage_extra/A132/T.edgelist"
+  },
+  {
+    "graph_id": "A133",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A133/G.edgelist",
+    "T_path": "data/forsage_extra/A133/T.edgelist"
+  },
+  {
+    "graph_id": "A134",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A134/G.edgelist",
+    "T_path": "data/forsage_extra/A134/T.edgelist"
+  },
+  {
+    "graph_id": "A135",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A135/G.edgelist",
+    "T_path": "data/forsage_extra/A135/T.edgelist"
+  },
+  {
+    "graph_id": "A136",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A136/G.edgelist",
+    "T_path": "data/forsage_extra/A136/T.edgelist"
+  },
+  {
+    "graph_id": "A137",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A137/G.edgelist",
+    "T_path": "data/forsage_extra/A137/T.edgelist"
+  },
+  {
+    "graph_id": "A138",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A138/G.edgelist",
+    "T_path": "data/forsage_extra/A138/T.edgelist"
+  },
+  {
+    "graph_id": "A139",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A139/G.edgelist",
+    "T_path": "data/forsage_extra/A139/T.edgelist"
+  },
+  {
+    "graph_id": "A140",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A140/G.edgelist",
+    "T_path": "data/forsage_extra/A140/T.edgelist"
+  },
+  {
+    "graph_id": "A141",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A141/G.edgelist",
+    "T_path": "data/forsage_extra/A141/T.edgelist"
+  },
+  {
+    "graph_id": "A142",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A142/G.edgelist",
+    "T_path": "data/forsage_extra/A142/T.edgelist"
+  },
+  {
+    "graph_id": "A143",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A143/G.edgelist",
+    "T_path": "data/forsage_extra/A143/T.edgelist"
+  },
+  {
+    "graph_id": "A144",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A144/G.edgelist",
+    "T_path": "data/forsage_extra/A144/T.edgelist"
+  },
+  {
+    "graph_id": "A145",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A145/G.edgelist",
+    "T_path": "data/forsage_extra/A145/T.edgelist"
+  },
+  {
+    "graph_id": "A146",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A146/G.edgelist",
+    "T_path": "data/forsage_extra/A146/T.edgelist"
+  },
+  {
+    "graph_id": "A147",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A147/G.edgelist",
+    "T_path": "data/forsage_extra/A147/T.edgelist"
+  },
+  {
+    "graph_id": "A148",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A148/G.edgelist",
+    "T_path": "data/forsage_extra/A148/T.edgelist"
+  },
+  {
+    "graph_id": "A149",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A149/G.edgelist",
+    "T_path": "data/forsage_extra/A149/T.edgelist"
+  },
+  {
+    "graph_id": "A150",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A150/G.edgelist",
+    "T_path": "data/forsage_extra/A150/T.edgelist"
+  },
+  {
+    "graph_id": "A151",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A151/G.edgelist",
+    "T_path": "data/forsage_extra/A151/T.edgelist"
+  },
+  {
+    "graph_id": "A152",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A152/G.edgelist",
+    "T_path": "data/forsage_extra/A152/T.edgelist"
+  },
+  {
+    "graph_id": "A153",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A153/G.edgelist",
+    "T_path": "data/forsage_extra/A153/T.edgelist"
+  },
+  {
+    "graph_id": "A154",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A154/G.edgelist",
+    "T_path": "data/forsage_extra/A154/T.edgelist"
+  },
+  {
+    "graph_id": "A155",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A155/G.edgelist",
+    "T_path": "data/forsage_extra/A155/T.edgelist"
+  },
+  {
+    "graph_id": "A156",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A156/G.edgelist",
+    "T_path": "data/forsage_extra/A156/T.edgelist"
+  },
+  {
+    "graph_id": "A157",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A157/G.edgelist",
+    "T_path": "data/forsage_extra/A157/T.edgelist"
+  },
+  {
+    "graph_id": "A158",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A158/G.edgelist",
+    "T_path": "data/forsage_extra/A158/T.edgelist"
+  },
+  {
+    "graph_id": "A159",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A159/G.edgelist",
+    "T_path": "data/forsage_extra/A159/T.edgelist"
+  },
+  {
+    "graph_id": "A160",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A160/G.edgelist",
+    "T_path": "data/forsage_extra/A160/T.edgelist"
+  },
+  {
+    "graph_id": "A161",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A161/G.edgelist",
+    "T_path": "data/forsage_extra/A161/T.edgelist"
+  },
+  {
+    "graph_id": "A162",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A162/G.edgelist",
+    "T_path": "data/forsage_extra/A162/T.edgelist"
+  },
+  {
+    "graph_id": "A163",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A163/G.edgelist",
+    "T_path": "data/forsage_extra/A163/T.edgelist"
+  },
+  {
+    "graph_id": "A164",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A164/G.edgelist",
+    "T_path": "data/forsage_extra/A164/T.edgelist"
+  },
+  {
+    "graph_id": "A165",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A165/G.edgelist",
+    "T_path": "data/forsage_extra/A165/T.edgelist"
+  },
+  {
+    "graph_id": "A166",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A166/G.edgelist",
+    "T_path": "data/forsage_extra/A166/T.edgelist"
+  },
+  {
+    "graph_id": "A167",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A167/G.edgelist",
+    "T_path": "data/forsage_extra/A167/T.edgelist"
+  },
+  {
+    "graph_id": "A168",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A168/G.edgelist",
+    "T_path": "data/forsage_extra/A168/T.edgelist"
+  },
+  {
+    "graph_id": "A169",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A169/G.edgelist",
+    "T_path": "data/forsage_extra/A169/T.edgelist"
+  },
+  {
+    "graph_id": "A170",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A170/G.edgelist",
+    "T_path": "data/forsage_extra/A170/T.edgelist"
+  },
+  {
+    "graph_id": "A171",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A171/G.edgelist",
+    "T_path": "data/forsage_extra/A171/T.edgelist"
+  },
+  {
+    "graph_id": "A172",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A172/G.edgelist",
+    "T_path": "data/forsage_extra/A172/T.edgelist"
+  },
+  {
+    "graph_id": "A173",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A173/G.edgelist",
+    "T_path": "data/forsage_extra/A173/T.edgelist"
+  },
+  {
+    "graph_id": "A174",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A174/G.edgelist",
+    "T_path": "data/forsage_extra/A174/T.edgelist"
+  },
+  {
+    "graph_id": "A175",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A175/G.edgelist",
+    "T_path": "data/forsage_extra/A175/T.edgelist"
+  },
+  {
+    "graph_id": "A176",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A176/G.edgelist",
+    "T_path": "data/forsage_extra/A176/T.edgelist"
+  },
+  {
+    "graph_id": "A177",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A177/G.edgelist",
+    "T_path": "data/forsage_extra/A177/T.edgelist"
+  },
+  {
+    "graph_id": "A178",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A178/G.edgelist",
+    "T_path": "data/forsage_extra/A178/T.edgelist"
+  },
+  {
+    "graph_id": "A179",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A179/G.edgelist",
+    "T_path": "data/forsage_extra/A179/T.edgelist"
+  },
+  {
+    "graph_id": "A180",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A180/G.edgelist",
+    "T_path": "data/forsage_extra/A180/T.edgelist"
+  },
+  {
+    "graph_id": "A181",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A181/G.edgelist",
+    "T_path": "data/forsage_extra/A181/T.edgelist"
+  },
+  {
+    "graph_id": "A182",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A182/G.edgelist",
+    "T_path": "data/forsage_extra/A182/T.edgelist"
+  },
+  {
+    "graph_id": "A183",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A183/G.edgelist",
+    "T_path": "data/forsage_extra/A183/T.edgelist"
+  },
+  {
+    "graph_id": "A184",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A184/G.edgelist",
+    "T_path": "data/forsage_extra/A184/T.edgelist"
+  },
+  {
+    "graph_id": "A185",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A185/G.edgelist",
+    "T_path": "data/forsage_extra/A185/T.edgelist"
+  },
+  {
+    "graph_id": "A186",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A186/G.edgelist",
+    "T_path": "data/forsage_extra/A186/T.edgelist"
+  },
+  {
+    "graph_id": "A187",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A187/G.edgelist",
+    "T_path": "data/forsage_extra/A187/T.edgelist"
+  },
+  {
+    "graph_id": "A188",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A188/G.edgelist",
+    "T_path": "data/forsage_extra/A188/T.edgelist"
+  },
+  {
+    "graph_id": "A189",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A189/G.edgelist",
+    "T_path": "data/forsage_extra/A189/T.edgelist"
+  },
+  {
+    "graph_id": "A190",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A190/G.edgelist",
+    "T_path": "data/forsage_extra/A190/T.edgelist"
+  },
+  {
+    "graph_id": "A191",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A191/G.edgelist",
+    "T_path": "data/forsage_extra/A191/T.edgelist"
+  },
+  {
+    "graph_id": "A192",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A192/G.edgelist",
+    "T_path": "data/forsage_extra/A192/T.edgelist"
+  },
+  {
+    "graph_id": "A193",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A193/G.edgelist",
+    "T_path": "data/forsage_extra/A193/T.edgelist"
+  },
+  {
+    "graph_id": "A194",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A194/G.edgelist",
+    "T_path": "data/forsage_extra/A194/T.edgelist"
+  },
+  {
+    "graph_id": "A195",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A195/G.edgelist",
+    "T_path": "data/forsage_extra/A195/T.edgelist"
+  },
+  {
+    "graph_id": "A196",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A196/G.edgelist",
+    "T_path": "data/forsage_extra/A196/T.edgelist"
+  },
+  {
+    "graph_id": "A197",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A197/G.edgelist",
+    "T_path": "data/forsage_extra/A197/T.edgelist"
+  },
+  {
+    "graph_id": "A198",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A198/G.edgelist",
+    "T_path": "data/forsage_extra/A198/T.edgelist"
+  },
+  {
+    "graph_id": "A199",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A199/G.edgelist",
+    "T_path": "data/forsage_extra/A199/T.edgelist"
+  },
+  {
+    "graph_id": "A200",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A200/G.edgelist",
+    "T_path": "data/forsage_extra/A200/T.edgelist"
+  },
+  {
+    "graph_id": "A201",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A201/G.edgelist",
+    "T_path": "data/forsage_extra/A201/T.edgelist"
+  },
+  {
+    "graph_id": "A202",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A202/G.edgelist",
+    "T_path": "data/forsage_extra/A202/T.edgelist"
+  },
+  {
+    "graph_id": "A203",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A203/G.edgelist",
+    "T_path": "data/forsage_extra/A203/T.edgelist"
+  },
+  {
+    "graph_id": "A204",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A204/G.edgelist",
+    "T_path": "data/forsage_extra/A204/T.edgelist"
+  },
+  {
+    "graph_id": "A205",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A205/G.edgelist",
+    "T_path": "data/forsage_extra/A205/T.edgelist"
+  },
+  {
+    "graph_id": "A206",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A206/G.edgelist",
+    "T_path": "data/forsage_extra/A206/T.edgelist"
+  },
+  {
+    "graph_id": "A207",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A207/G.edgelist",
+    "T_path": "data/forsage_extra/A207/T.edgelist"
+  },
+  {
+    "graph_id": "A208",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A208/G.edgelist",
+    "T_path": "data/forsage_extra/A208/T.edgelist"
+  },
+  {
+    "graph_id": "A209",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A209/G.edgelist",
+    "T_path": "data/forsage_extra/A209/T.edgelist"
+  },
+  {
+    "graph_id": "A210",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A210/G.edgelist",
+    "T_path": "data/forsage_extra/A210/T.edgelist"
+  },
+  {
+    "graph_id": "A211",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A211/G.edgelist",
+    "T_path": "data/forsage_extra/A211/T.edgelist"
+  },
+  {
+    "graph_id": "A212",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A212/G.edgelist",
+    "T_path": "data/forsage_extra/A212/T.edgelist"
+  },
+  {
+    "graph_id": "A213",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A213/G.edgelist",
+    "T_path": "data/forsage_extra/A213/T.edgelist"
+  },
+  {
+    "graph_id": "A214",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A214/G.edgelist",
+    "T_path": "data/forsage_extra/A214/T.edgelist"
+  },
+  {
+    "graph_id": "A215",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A215/G.edgelist",
+    "T_path": "data/forsage_extra/A215/T.edgelist"
+  },
+  {
+    "graph_id": "A216",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A216/G.edgelist",
+    "T_path": "data/forsage_extra/A216/T.edgelist"
+  },
+  {
+    "graph_id": "A217",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A217/G.edgelist",
+    "T_path": "data/forsage_extra/A217/T.edgelist"
+  },
+  {
+    "graph_id": "A218",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A218/G.edgelist",
+    "T_path": "data/forsage_extra/A218/T.edgelist"
+  },
+  {
+    "graph_id": "A219",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A219/G.edgelist",
+    "T_path": "data/forsage_extra/A219/T.edgelist"
+  },
+  {
+    "graph_id": "A220",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A220/G.edgelist",
+    "T_path": "data/forsage_extra/A220/T.edgelist"
+  },
+  {
+    "graph_id": "A221",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A221/G.edgelist",
+    "T_path": "data/forsage_extra/A221/T.edgelist"
+  },
+  {
+    "graph_id": "A222",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A222/G.edgelist",
+    "T_path": "data/forsage_extra/A222/T.edgelist"
+  },
+  {
+    "graph_id": "A223",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A223/G.edgelist",
+    "T_path": "data/forsage_extra/A223/T.edgelist"
+  },
+  {
+    "graph_id": "A224",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A224/G.edgelist",
+    "T_path": "data/forsage_extra/A224/T.edgelist"
+  },
+  {
+    "graph_id": "A225",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A225/G.edgelist",
+    "T_path": "data/forsage_extra/A225/T.edgelist"
+  },
+  {
+    "graph_id": "A226",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A226/G.edgelist",
+    "T_path": "data/forsage_extra/A226/T.edgelist"
+  },
+  {
+    "graph_id": "A227",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A227/G.edgelist",
+    "T_path": "data/forsage_extra/A227/T.edgelist"
+  },
+  {
+    "graph_id": "A228",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A228/G.edgelist",
+    "T_path": "data/forsage_extra/A228/T.edgelist"
+  },
+  {
+    "graph_id": "A229",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A229/G.edgelist",
+    "T_path": "data/forsage_extra/A229/T.edgelist"
+  },
+  {
+    "graph_id": "A230",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A230/G.edgelist",
+    "T_path": "data/forsage_extra/A230/T.edgelist"
+  },
+  {
+    "graph_id": "A231",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A231/G.edgelist",
+    "T_path": "data/forsage_extra/A231/T.edgelist"
+  },
+  {
+    "graph_id": "A232",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A232/G.edgelist",
+    "T_path": "data/forsage_extra/A232/T.edgelist"
+  },
+  {
+    "graph_id": "A233",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A233/G.edgelist",
+    "T_path": "data/forsage_extra/A233/T.edgelist"
+  },
+  {
+    "graph_id": "A234",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A234/G.edgelist",
+    "T_path": "data/forsage_extra/A234/T.edgelist"
+  },
+  {
+    "graph_id": "A235",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A235/G.edgelist",
+    "T_path": "data/forsage_extra/A235/T.edgelist"
+  },
+  {
+    "graph_id": "A236",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A236/G.edgelist",
+    "T_path": "data/forsage_extra/A236/T.edgelist"
+  },
+  {
+    "graph_id": "A237",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A237/G.edgelist",
+    "T_path": "data/forsage_extra/A237/T.edgelist"
+  },
+  {
+    "graph_id": "A238",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A238/G.edgelist",
+    "T_path": "data/forsage_extra/A238/T.edgelist"
+  },
+  {
+    "graph_id": "A239",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A239/G.edgelist",
+    "T_path": "data/forsage_extra/A239/T.edgelist"
+  },
+  {
+    "graph_id": "A240",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A240/G.edgelist",
+    "T_path": "data/forsage_extra/A240/T.edgelist"
+  },
+  {
+    "graph_id": "A241",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A241/G.edgelist",
+    "T_path": "data/forsage_extra/A241/T.edgelist"
+  },
+  {
+    "graph_id": "A242",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A242/G.edgelist",
+    "T_path": "data/forsage_extra/A242/T.edgelist"
+  },
+  {
+    "graph_id": "A243",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A243/G.edgelist",
+    "T_path": "data/forsage_extra/A243/T.edgelist"
+  },
+  {
+    "graph_id": "A244",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A244/G.edgelist",
+    "T_path": "data/forsage_extra/A244/T.edgelist"
+  },
+  {
+    "graph_id": "A245",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A245/G.edgelist",
+    "T_path": "data/forsage_extra/A245/T.edgelist"
+  },
+  {
+    "graph_id": "A246",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A246/G.edgelist",
+    "T_path": "data/forsage_extra/A246/T.edgelist"
+  },
+  {
+    "graph_id": "A247",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A247/G.edgelist",
+    "T_path": "data/forsage_extra/A247/T.edgelist"
+  },
+  {
+    "graph_id": "A248",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A248/G.edgelist",
+    "T_path": "data/forsage_extra/A248/T.edgelist"
+  },
+  {
+    "graph_id": "A249",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A249/G.edgelist",
+    "T_path": "data/forsage_extra/A249/T.edgelist"
+  },
+  {
+    "graph_id": "A250",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A250/G.edgelist",
+    "T_path": "data/forsage_extra/A250/T.edgelist"
+  },
+  {
+    "graph_id": "A251",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A251/G.edgelist",
+    "T_path": "data/forsage_extra/A251/T.edgelist"
+  },
+  {
+    "graph_id": "A252",
+    "collection": "forsage",
+    "G_path": "data/forsage_extra/A252/G.edgelist",
+    "T_path": "data/forsage_extra/A252/T.edgelist"
+  }
+]

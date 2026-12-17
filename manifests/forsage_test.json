@@ -1,0 +1,62 @@
+[
+  {
+    "graph_id": "F10",
+    "collection": "forsage",
+    "G_path": "data/forsage/F10/G.edgelist",
+    "T_path": "data/forsage/F10/T.edgelist"
+  },
+  {
+    "graph_id": "F11",
+    "collection": "forsage",
+    "G_path": "data/forsage/F11/G.edgelist",
+    "T_path": "data/forsage/F11/T.edgelist"
+  },
+  {
+    "graph_id": "F12",
+    "collection": "forsage",
+    "G_path": "data/forsage/F12/G.edgelist",
+    "T_path": "data/forsage/F12/T.edgelist"
+  },
+  {
+    "graph_id": "F13",
+    "collection": "forsage",
+    "G_path": "data/forsage/F13/G.edgelist",
+    "T_path": "data/forsage/F13/T.edgelist"
+  },
+  {
+    "graph_id": "F14",
+    "collection": "forsage",
+    "G_path": "data/forsage/F14/G.edgelist",
+    "T_path": "data/forsage/F14/T.edgelist"
+  },
+  {
+    "graph_id": "F15",
+    "collection": "forsage",
+    "G_path": "data/forsage/F15/G.edgelist",
+    "T_path": "data/forsage/F15/T.edgelist"
+  },
+  {
+    "graph_id": "F16",
+    "collection": "forsage",
+    "G_path": "data/forsage/F16/G.edgelist",
+    "T_path": "data/forsage/F16/T.edgelist"
+  },
+  {
+    "graph_id": "F17",
+    "collection": "forsage",
+    "G_path": "data/forsage/F17/G.edgelist",
+    "T_path": "data/forsage/F17/T.edgelist"
+  },
+  {
+    "graph_id": "F18",
+    "collection": "forsage",
+    "G_path": "data/forsage/F18/G.edgelist",
+    "T_path": "data/forsage/F18/T.edgelist"
+  },
+  {
+    "graph_id": "F19",
+    "collection": "forsage",
+    "G_path": "data/forsage/F19/G.edgelist",
+    "T_path": "data/forsage/F19/T.edgelist"
+  }
+]

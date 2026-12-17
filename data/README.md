@@ -38,6 +38,39 @@ An edge list: one `source target` pair per line.
 
 `python -m helm.cli convert` builds these files from plain `source,target` CSVs.
 
+## Additional data
+
+### Forsage (`forsage`, `forsage_extra`)
+
+Referral trees of the Forsage pyramid scheme (Ethereum smart contract).
+
+- `data/forsage/F00..F19`: the 20 graphs of the paper. `manifests/forsage_train.json` = F00-F09,
+  `manifests/forsage_test.json` = F10-F19. `data/forsage/build_info.json` lists the root wallet,
+  |V|, |E| and split of each graph.
+- `data/forsage_extra/A000..A252`: 253 more graphs built the same way, with roots disjoint from the
+  test roots. `manifests/forsage_extra_train.json` lists them (collection `forsage`) for use as a
+  large training set.
+- G is the observed graph, T the referral tree (parent -> child). Both directed.
+- `configs/xgb_forsage.json`: XGBoost hyperparameters (Optuna best, seed 42). Pass it with
+  `--hyperparams`.
+- `scripts/forsage_build/`: download (Etherscan / Blockscout logs) and build scripts. The download
+  scripts read the API key from the `ETHERSCAN_API_KEY` environment variable.
+
+```
+scripts/run_helm.sh --train manifests/forsage_train.json --apply manifests/forsage_test.json \
+    --output-dir runs/forsage --hyperparams configs/xgb_forsage.json --seed 42
+scripts/run_helm.sh --train manifests/forsage_extra_train.json --apply manifests/forsage_test.json \
+    --output-dir runs/forsage_extra --hyperparams configs/xgb_forsage.json --seed 42
+```
+
+### More Wikipedia graphs (in `wiki`)
+
+`data/wiki/` also holds 91 more category graphs (Physics, Chemistry, Statistics, ...), built the
+same way and disjoint from the `wiki` test categories, for 111 in all.
+`manifests/wiki_train_all.json` is the 10 graphs of `wiki_train.json` plus these 91 (101 graphs), a
+larger training set for `manifests/wiki_test.json`. `wiki_train.json` and `wiki_test.json` are
+unchanged.
+
 ## Sources and terms
 
 The data keeps the terms of its sources, which differ from the GPL that covers the code.
@@ -47,6 +80,7 @@ The data keeps the terms of its sources, which differ from the GPL that covers t
 - **MemeTracker**: derived from the MemeTracker data of J. Leskovec, L. Backstrom and
   J. Kleinberg, "Meme-tracking and the Dynamics of the News Cycle", ACM SIGKDD 2009
   (<https://snap.stanford.edu/data/memetracker9.html>). Please cite that paper.
+- **Forsage**: public Ethereum event logs of the Forsage contract (via Etherscan / Blockscout).
 - **Microbiome**: co-occurrence networks of the studies analysed in O. Shtossel, A. Goldberg,
   S. Turjeman, E. Shtossel, S. Finkelstein, N. Shnerb, O. Koren and Y. Louzoun, "Shifting from
   Abundance and Centrality-Fluctuating Microbes are Key Drivers of Long Lasting Microbiome

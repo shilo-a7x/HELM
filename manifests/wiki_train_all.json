@@ -1,0 +1,608 @@
+[
+  {
+    "graph_id": "Graph theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Graph theory/G.edgelist",
+    "T_path": "data/wiki/Graph theory/T.edgelist"
+  },
+  {
+    "graph_id": "Linear algebra",
+    "collection": "wiki",
+    "G_path": "data/wiki/Linear algebra/G.edgelist",
+    "T_path": "data/wiki/Linear algebra/T.edgelist"
+  },
+  {
+    "graph_id": "Calculus",
+    "collection": "wiki",
+    "G_path": "data/wiki/Calculus/G.edgelist",
+    "T_path": "data/wiki/Calculus/T.edgelist"
+  },
+  {
+    "graph_id": "Topology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Topology/G.edgelist",
+    "T_path": "data/wiki/Topology/T.edgelist"
+  },
+  {
+    "graph_id": "Electronics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Electronics/G.edgelist",
+    "T_path": "data/wiki/Electronics/T.edgelist"
+  },
+  {
+    "graph_id": "Neuroscience",
+    "collection": "wiki",
+    "G_path": "data/wiki/Neuroscience/G.edgelist",
+    "T_path": "data/wiki/Neuroscience/T.edgelist"
+  },
+  {
+    "graph_id": "Biochemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Biochemistry/G.edgelist",
+    "T_path": "data/wiki/Biochemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Philosophy",
+    "collection": "wiki",
+    "G_path": "data/wiki/Philosophy/G.edgelist",
+    "T_path": "data/wiki/Philosophy/T.edgelist"
+  },
+  {
+    "graph_id": "Robotics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Robotics/G.edgelist",
+    "T_path": "data/wiki/Robotics/T.edgelist"
+  },
+  {
+    "graph_id": "Probability theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Probability theory/G.edgelist",
+    "T_path": "data/wiki/Probability theory/T.edgelist"
+  },
+  {
+    "graph_id": "Physics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Physics/G.edgelist",
+    "T_path": "data/wiki/Physics/T.edgelist"
+  },
+  {
+    "graph_id": "Chemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Chemistry/G.edgelist",
+    "T_path": "data/wiki/Chemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Statistics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Statistics/G.edgelist",
+    "T_path": "data/wiki/Statistics/T.edgelist"
+  },
+  {
+    "graph_id": "Number theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Number theory/G.edgelist",
+    "T_path": "data/wiki/Number theory/T.edgelist"
+  },
+  {
+    "graph_id": "Abstract algebra",
+    "collection": "wiki",
+    "G_path": "data/wiki/Abstract algebra/G.edgelist",
+    "T_path": "data/wiki/Abstract algebra/T.edgelist"
+  },
+  {
+    "graph_id": "Geometry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Geometry/G.edgelist",
+    "T_path": "data/wiki/Geometry/T.edgelist"
+  },
+  {
+    "graph_id": "Combinatorics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Combinatorics/G.edgelist",
+    "T_path": "data/wiki/Combinatorics/T.edgelist"
+  },
+  {
+    "graph_id": "Operations research",
+    "collection": "wiki",
+    "G_path": "data/wiki/Operations research/G.edgelist",
+    "T_path": "data/wiki/Operations research/T.edgelist"
+  },
+  {
+    "graph_id": "Information theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Information theory/G.edgelist",
+    "T_path": "data/wiki/Information theory/T.edgelist"
+  },
+  {
+    "graph_id": "Signal processing",
+    "collection": "wiki",
+    "G_path": "data/wiki/Signal processing/G.edgelist",
+    "T_path": "data/wiki/Signal processing/T.edgelist"
+  },
+  {
+    "graph_id": "Computer networking",
+    "collection": "wiki",
+    "G_path": "data/wiki/Computer networking/G.edgelist",
+    "T_path": "data/wiki/Computer networking/T.edgelist"
+  },
+  {
+    "graph_id": "Databases",
+    "collection": "wiki",
+    "G_path": "data/wiki/Databases/G.edgelist",
+    "T_path": "data/wiki/Databases/T.edgelist"
+  },
+  {
+    "graph_id": "Operating systems",
+    "collection": "wiki",
+    "G_path": "data/wiki/Operating systems/G.edgelist",
+    "T_path": "data/wiki/Operating systems/T.edgelist"
+  },
+  {
+    "graph_id": "Programming languages",
+    "collection": "wiki",
+    "G_path": "data/wiki/Programming languages/G.edgelist",
+    "T_path": "data/wiki/Programming languages/T.edgelist"
+  },
+  {
+    "graph_id": "Distributed computing",
+    "collection": "wiki",
+    "G_path": "data/wiki/Distributed computing/G.edgelist",
+    "T_path": "data/wiki/Distributed computing/T.edgelist"
+  },
+  {
+    "graph_id": "Quantum mechanics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Quantum mechanics/G.edgelist",
+    "T_path": "data/wiki/Quantum mechanics/T.edgelist"
+  },
+  {
+    "graph_id": "Thermodynamics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Thermodynamics/G.edgelist",
+    "T_path": "data/wiki/Thermodynamics/T.edgelist"
+  },
+  {
+    "graph_id": "Electromagnetism",
+    "collection": "wiki",
+    "G_path": "data/wiki/Electromagnetism/G.edgelist",
+    "T_path": "data/wiki/Electromagnetism/T.edgelist"
+  },
+  {
+    "graph_id": "Optics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Optics/G.edgelist",
+    "T_path": "data/wiki/Optics/T.edgelist"
+  },
+  {
+    "graph_id": "Astronomy",
+    "collection": "wiki",
+    "G_path": "data/wiki/Astronomy/G.edgelist",
+    "T_path": "data/wiki/Astronomy/T.edgelist"
+  },
+  {
+    "graph_id": "Physical cosmology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Physical cosmology/G.edgelist",
+    "T_path": "data/wiki/Physical cosmology/T.edgelist"
+  },
+  {
+    "graph_id": "Particle physics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Particle physics/G.edgelist",
+    "T_path": "data/wiki/Particle physics/T.edgelist"
+  },
+  {
+    "graph_id": "Nuclear physics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Nuclear physics/G.edgelist",
+    "T_path": "data/wiki/Nuclear physics/T.edgelist"
+  },
+  {
+    "graph_id": "Condensed matter physics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Condensed matter physics/G.edgelist",
+    "T_path": "data/wiki/Condensed matter physics/T.edgelist"
+  },
+  {
+    "graph_id": "Fluid dynamics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Fluid dynamics/G.edgelist",
+    "T_path": "data/wiki/Fluid dynamics/T.edgelist"
+  },
+  {
+    "graph_id": "Classical mechanics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Classical mechanics/G.edgelist",
+    "T_path": "data/wiki/Classical mechanics/T.edgelist"
+  },
+  {
+    "graph_id": "Organic chemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Organic chemistry/G.edgelist",
+    "T_path": "data/wiki/Organic chemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Inorganic chemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Inorganic chemistry/G.edgelist",
+    "T_path": "data/wiki/Inorganic chemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Physical chemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Physical chemistry/G.edgelist",
+    "T_path": "data/wiki/Physical chemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Analytical chemistry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Analytical chemistry/G.edgelist",
+    "T_path": "data/wiki/Analytical chemistry/T.edgelist"
+  },
+  {
+    "graph_id": "Molecular biology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Molecular biology/G.edgelist",
+    "T_path": "data/wiki/Molecular biology/T.edgelist"
+  },
+  {
+    "graph_id": "Cell biology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Cell biology/G.edgelist",
+    "T_path": "data/wiki/Cell biology/T.edgelist"
+  },
+  {
+    "graph_id": "Microbiology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Microbiology/G.edgelist",
+    "T_path": "data/wiki/Microbiology/T.edgelist"
+  },
+  {
+    "graph_id": "Immunology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Immunology/G.edgelist",
+    "T_path": "data/wiki/Immunology/T.edgelist"
+  },
+  {
+    "graph_id": "Ecology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Ecology/G.edgelist",
+    "T_path": "data/wiki/Ecology/T.edgelist"
+  },
+  {
+    "graph_id": "Evolutionary biology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Evolutionary biology/G.edgelist",
+    "T_path": "data/wiki/Evolutionary biology/T.edgelist"
+  },
+  {
+    "graph_id": "Botany",
+    "collection": "wiki",
+    "G_path": "data/wiki/Botany/G.edgelist",
+    "T_path": "data/wiki/Botany/T.edgelist"
+  },
+  {
+    "graph_id": "Zoology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Zoology/G.edgelist",
+    "T_path": "data/wiki/Zoology/T.edgelist"
+  },
+  {
+    "graph_id": "Pharmacology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Pharmacology/G.edgelist",
+    "T_path": "data/wiki/Pharmacology/T.edgelist"
+  },
+  {
+    "graph_id": "Epidemiology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Epidemiology/G.edgelist",
+    "T_path": "data/wiki/Epidemiology/T.edgelist"
+  },
+  {
+    "graph_id": "Psychology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Psychology/G.edgelist",
+    "T_path": "data/wiki/Psychology/T.edgelist"
+  },
+  {
+    "graph_id": "Cognitive science",
+    "collection": "wiki",
+    "G_path": "data/wiki/Cognitive science/G.edgelist",
+    "T_path": "data/wiki/Cognitive science/T.edgelist"
+  },
+  {
+    "graph_id": "Linguistics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Linguistics/G.edgelist",
+    "T_path": "data/wiki/Linguistics/T.edgelist"
+  },
+  {
+    "graph_id": "Sociology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Sociology/G.edgelist",
+    "T_path": "data/wiki/Sociology/T.edgelist"
+  },
+  {
+    "graph_id": "Political science",
+    "collection": "wiki",
+    "G_path": "data/wiki/Political science/G.edgelist",
+    "T_path": "data/wiki/Political science/T.edgelist"
+  },
+  {
+    "graph_id": "Game theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Game theory/G.edgelist",
+    "T_path": "data/wiki/Game theory/T.edgelist"
+  },
+  {
+    "graph_id": "Econometrics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Econometrics/G.edgelist",
+    "T_path": "data/wiki/Econometrics/T.edgelist"
+  },
+  {
+    "graph_id": "Finance",
+    "collection": "wiki",
+    "G_path": "data/wiki/Finance/G.edgelist",
+    "T_path": "data/wiki/Finance/T.edgelist"
+  },
+  {
+    "graph_id": "Accounting",
+    "collection": "wiki",
+    "G_path": "data/wiki/Accounting/G.edgelist",
+    "T_path": "data/wiki/Accounting/T.edgelist"
+  },
+  {
+    "graph_id": "Marketing",
+    "collection": "wiki",
+    "G_path": "data/wiki/Marketing/G.edgelist",
+    "T_path": "data/wiki/Marketing/T.edgelist"
+  },
+  {
+    "graph_id": "Management",
+    "collection": "wiki",
+    "G_path": "data/wiki/Management/G.edgelist",
+    "T_path": "data/wiki/Management/T.edgelist"
+  },
+  {
+    "graph_id": "Ethics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Ethics/G.edgelist",
+    "T_path": "data/wiki/Ethics/T.edgelist"
+  },
+  {
+    "graph_id": "Logic",
+    "collection": "wiki",
+    "G_path": "data/wiki/Logic/G.edgelist",
+    "T_path": "data/wiki/Logic/T.edgelist"
+  },
+  {
+    "graph_id": "Epistemology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Epistemology/G.edgelist",
+    "T_path": "data/wiki/Epistemology/T.edgelist"
+  },
+  {
+    "graph_id": "Metaphysics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Metaphysics/G.edgelist",
+    "T_path": "data/wiki/Metaphysics/T.edgelist"
+  },
+  {
+    "graph_id": "Aesthetics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Aesthetics/G.edgelist",
+    "T_path": "data/wiki/Aesthetics/T.edgelist"
+  },
+  {
+    "graph_id": "Geology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Geology/G.edgelist",
+    "T_path": "data/wiki/Geology/T.edgelist"
+  },
+  {
+    "graph_id": "Meteorology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Meteorology/G.edgelist",
+    "T_path": "data/wiki/Meteorology/T.edgelist"
+  },
+  {
+    "graph_id": "Oceanography",
+    "collection": "wiki",
+    "G_path": "data/wiki/Oceanography/G.edgelist",
+    "T_path": "data/wiki/Oceanography/T.edgelist"
+  },
+  {
+    "graph_id": "Hydrology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Hydrology/G.edgelist",
+    "T_path": "data/wiki/Hydrology/T.edgelist"
+  },
+  {
+    "graph_id": "Seismology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Seismology/G.edgelist",
+    "T_path": "data/wiki/Seismology/T.edgelist"
+  },
+  {
+    "graph_id": "Civil engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Civil engineering/G.edgelist",
+    "T_path": "data/wiki/Civil engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Mechanical engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Mechanical engineering/G.edgelist",
+    "T_path": "data/wiki/Mechanical engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Chemical engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Chemical engineering/G.edgelist",
+    "T_path": "data/wiki/Chemical engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Materials science",
+    "collection": "wiki",
+    "G_path": "data/wiki/Materials science/G.edgelist",
+    "T_path": "data/wiki/Materials science/T.edgelist"
+  },
+  {
+    "graph_id": "Aerospace engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Aerospace engineering/G.edgelist",
+    "T_path": "data/wiki/Aerospace engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Telecommunications",
+    "collection": "wiki",
+    "G_path": "data/wiki/Telecommunications/G.edgelist",
+    "T_path": "data/wiki/Telecommunications/T.edgelist"
+  },
+  {
+    "graph_id": "Renewable energy",
+    "collection": "wiki",
+    "G_path": "data/wiki/Renewable energy/G.edgelist",
+    "T_path": "data/wiki/Renewable energy/T.edgelist"
+  },
+  {
+    "graph_id": "Archaeology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Archaeology/G.edgelist",
+    "T_path": "data/wiki/Archaeology/T.edgelist"
+  },
+  {
+    "graph_id": "Musicology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Musicology/G.edgelist",
+    "T_path": "data/wiki/Musicology/T.edgelist"
+  },
+  {
+    "graph_id": "Dynamical systems",
+    "collection": "wiki",
+    "G_path": "data/wiki/Dynamical systems/G.edgelist",
+    "T_path": "data/wiki/Dynamical systems/T.edgelist"
+  },
+  {
+    "graph_id": "Differential geometry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Differential geometry/G.edgelist",
+    "T_path": "data/wiki/Differential geometry/T.edgelist"
+  },
+  {
+    "graph_id": "Algebraic geometry",
+    "collection": "wiki",
+    "G_path": "data/wiki/Algebraic geometry/G.edgelist",
+    "T_path": "data/wiki/Algebraic geometry/T.edgelist"
+  },
+  {
+    "graph_id": "Bioinformatics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Bioinformatics/G.edgelist",
+    "T_path": "data/wiki/Bioinformatics/T.edgelist"
+  },
+  {
+    "graph_id": "Software engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Software engineering/G.edgelist",
+    "T_path": "data/wiki/Software engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Human–computer interaction",
+    "collection": "wiki",
+    "G_path": "data/wiki/Human–computer interaction/G.edgelist",
+    "T_path": "data/wiki/Human–computer interaction/T.edgelist"
+  },
+  {
+    "graph_id": "Statistical mechanics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Statistical mechanics/G.edgelist",
+    "T_path": "data/wiki/Statistical mechanics/T.edgelist"
+  },
+  {
+    "graph_id": "Biophysics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Biophysics/G.edgelist",
+    "T_path": "data/wiki/Biophysics/T.edgelist"
+  },
+  {
+    "graph_id": "Neurology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Neurology/G.edgelist",
+    "T_path": "data/wiki/Neurology/T.edgelist"
+  },
+  {
+    "graph_id": "Astrophysics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Astrophysics/G.edgelist",
+    "T_path": "data/wiki/Astrophysics/T.edgelist"
+  },
+  {
+    "graph_id": "Paleontology",
+    "collection": "wiki",
+    "G_path": "data/wiki/Paleontology/G.edgelist",
+    "T_path": "data/wiki/Paleontology/T.edgelist"
+  },
+  {
+    "graph_id": "Mineralogy",
+    "collection": "wiki",
+    "G_path": "data/wiki/Mineralogy/G.edgelist",
+    "T_path": "data/wiki/Mineralogy/T.edgelist"
+  },
+  {
+    "graph_id": "Crystallography",
+    "collection": "wiki",
+    "G_path": "data/wiki/Crystallography/G.edgelist",
+    "T_path": "data/wiki/Crystallography/T.edgelist"
+  },
+  {
+    "graph_id": "Electrical engineering",
+    "collection": "wiki",
+    "G_path": "data/wiki/Electrical engineering/G.edgelist",
+    "T_path": "data/wiki/Electrical engineering/T.edgelist"
+  },
+  {
+    "graph_id": "Mathematical physics",
+    "collection": "wiki",
+    "G_path": "data/wiki/Mathematical physics/G.edgelist",
+    "T_path": "data/wiki/Mathematical physics/T.edgelist"
+  },
+  {
+    "graph_id": "Formal languages",
+    "collection": "wiki",
+    "G_path": "data/wiki/Formal languages/G.edgelist",
+    "T_path": "data/wiki/Formal languages/T.edgelist"
+  },
+  {
+    "graph_id": "Computer architecture",
+    "collection": "wiki",
+    "G_path": "data/wiki/Computer architecture/G.edgelist",
+    "T_path": "data/wiki/Computer architecture/T.edgelist"
+  },
+  {
+    "graph_id": "Group theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Group theory/G.edgelist",
+    "T_path": "data/wiki/Group theory/T.edgelist"
+  },
+  {
+    "graph_id": "Ring theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Ring theory/G.edgelist",
+    "T_path": "data/wiki/Ring theory/T.edgelist"
+  },
+  {
+    "graph_id": "Mathematical analysis",
+    "collection": "wiki",
+    "G_path": "data/wiki/Mathematical analysis/G.edgelist",
+    "T_path": "data/wiki/Mathematical analysis/T.edgelist"
+  },
+  {
+    "graph_id": "Measure theory",
+    "collection": "wiki",
+    "G_path": "data/wiki/Measure theory/G.edgelist",
+    "T_path": "data/wiki/Measure theory/T.edgelist"
+  }
+]
